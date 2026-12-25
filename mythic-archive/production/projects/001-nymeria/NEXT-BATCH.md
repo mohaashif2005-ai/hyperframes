@@ -9,8 +9,9 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–16 complete, chapter 17 shots 01–33 (478
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 12 to go.
+- Made so far: chapters 1–16 complete, chapter 17 shots 01–35 and
+  39–43 (485 storyboard shots), trailer (ctr) 01–10, title (cti)
+  01–03. 5 to go: c17-36..38 remakes + c17-44..45.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -104,17 +105,25 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   Flags: c17-29 very dark, figures tiny at top edge; c17-31 wall
   reads medieval-castle; c17-33 has a ship porthole. One upload
   (c17-30) needed a retry after a typo'd field; all 10 in Drive once.
-- Next batch is **51**: c17-34..43 — the hook/title/thumbnail concept
-  lines from the script tail, as NO-TEXT images with negative space:
-  burning fleet wide (chosen hook), lamps lit facade, food warm
-  interior, empty city street, little girl counting lamps from
-  behind (very wide/distant), six kings in golden chains wide,
-  thumbnail A (woman back + child holding sleeve, burning fleet),
-  thumbnail B (black city lit, nobody), thumbnail C (SQUARE golden
-  cage in yellow fog, hand on bars), voices = closing river sunrise.
-  Then batch 52 finishes c17-44..45 (production-meta lines) — spare
-  generation slots there can remake the worst flags (c16-31 Egyptian
-  ruins first) if the owner wants.
+- Batch 51 done EXCEPT c17-36/37/38 (25 Dec 2026): 34, 35, 39, 40,
+  41, 42, 43 uploaded. c17-36 (food warm), c17-37 (nobody there
+  street), c17-38 (girl counting lamps) FAILED generation ("Try
+  again") and the 10-try turn limit was hit — remake FIRST in batch
+  52 (simpler prompts; c17-38 child = very wide from behind only).
+  Strongest: c17-35 burning fleet, c17-40 thumb A, c17-42 thumb C.
+  Flags: c17-34 tall-ship drift; c17-39 chains read dark/rope-like.
+  A duplicate upload call for c17-42 was auto-blocked (one copy).
+  REGISTER has NOT-MADE rows for 36..38 — replace them in batch 52.
+- Next batch is **52 (FINAL)**: remakes c17-36 food warm, c17-37
+  nobody-there empty street, c17-38 girl counting lamps (wide from
+  behind); then c17-44 (new voices needed: empty chairs + blank
+  scrolls at a cabin table) and c17-45 (owner hears two choices:
+  two boats side by side at dawn). Spare slots (5): remake the
+  worst recorded flags — c16-31 Egyptian ruins (black-stone Yeen
+  shore instead), c14-13 dragon prows (plain prows), c15-01 garbled
+  map lettering (blank map), c17-08 invisible second lamp, c16-35
+  faint tears/oversized lantern. For remakes: upload new file, trash
+  the old Drive file, REPLACE its REGISTER row id (no duplicates).
 
 ## Batch 23 (done 24 Dec 2026)
 
