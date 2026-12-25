@@ -189,9 +189,14 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
 - Voices registered 25 Dec 2026: narrator voice-00, Nymeria voice-01,
   Sira voice-02, Garin voice-03 (earlier), Dav voice-04, Mother
   voice-05, Pirate King voice-06, Druselka voice-07, Old Man
-  voice-08. Still to do: record all dialogue/narration lines with
-  these voices; check character lines run together in nym-1, sira,
-  garin audio.
+  voice-08. Recording started 25 Dec 2026: Audio Batch A01 (trailer +
+  ch.1, 9 of 10 clips uploaded to Drive Film 001 folder; map in
+  AUDIO.md) — a01-10 ch.1 Sarhoy narration was moderation-blocked,
+  retry split in A02. Still to do: record all remaining dialogue/
+  narration lines chapter by chapter; check character lines run
+  together in nym-1, sira, garin audio. NOTE: pre-existing Drive
+  folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
+  (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.
 
 ## Open questions for the owner (do not block batches)
