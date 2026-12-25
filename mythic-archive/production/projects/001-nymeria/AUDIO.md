@@ -65,3 +65,23 @@ Drive IDs: a02-01 1nQZ1vlHIwIqhsmSSMxM92cd3VLcF27Gu · a02-02
 1TjefY78kCNPpKfSWSSboAH3q0gxfXLmz · a02-09
 1T9PTiLNA9j-8O5-v07k1Ot2zkOtuTdcJ · a02-10
 1g5xzbNP44j-bRy8ky1UL0YAUvx9tvEx9
+
+## A03 — Chapter 3: The summer she was wrong (25 Dec 2026)
+
+- a03-01-ch03-narr.mp3 — narrator — "And then they started winning..." through "Mother won't let them."
+- a03-02-ch03-narr.mp3 — narrator — "The first city fell in a day..." through three dragons over the walls.
+- a03-03-ch03-narr.mp3 — narrator — "The first one dived. And the river stood up..." through sky turned to steam.
+- a03-04-ch03-narr.mp3 — narrator — "Men were burning, and screaming..." through "didn't get up."
+- a03-05-ch03-narr.mp3 — narrator — "Then a second one fell..." through "Nobody had ever seen a dragon afraid."
+- a03-06-ch03-narr.mp3 — narrator — "The news went upriver by boat..." through Sira dancing with the turtle.
+- a03-07-ch03-narr.mp3 — narrator — "And people began to look up at the palace windows..." through "one question."
+- a03-08-ch03-nymeria.mp3 — Nymeria — "Where did the third one go?"
+
+Drive IDs: a03-01 1GUpV3e2JaDK_4xvxZooZI5LfdwTkJr7m · a03-02
+14xY_ogJeuV9nw-CuSf6_D4c5eRzawk8E · a03-03
+1r72Mh4Wv9gho7acNeEudn_22z1c-Xltu · a03-04
+1N590-YukgdNLyX_qRUJ4gadJuQmmTsGG · a03-05
+1GAxu6l-ydAw_l_WPyRqeSub8lEmBIzFT · a03-06
+1SHoykGf2Qr6qDO_cX3Dm7LQxeX6aSAuc · a03-07
+1KNPvsrcrk7gbLTdyIn2cO9frXUTh1TJi · a03-08
+1zTE_tK-CxIu25tYneYw3mG_fAIfoccSV
