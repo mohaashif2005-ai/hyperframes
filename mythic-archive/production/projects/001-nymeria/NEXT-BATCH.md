@@ -275,7 +275,18 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
 
 ## Open questions for the owner (do not block batches)
 
-Redo c04-08 helmet? Redo c03-05 (plumed helmets)? Correct c02-03 (eight
-rulers shown, story has six)? Sira at 12 older? Narrator pace? Thumbnail
+Batch 56 done 25 Dec 2026 (owner open-question shots audited):
+c02-03 remade — exactly six enthroned rulers (three per side) around
+Garin in the water hall, ref-based on garin.jpg and upscaled; c03-05
+remade — plain bronze helmets (no plumes/topknots), turtle shields,
+river war galleys visible through the splintered gate; c04-08 KEPT —
+at 1.8 s the bronze dome helmet reads ancient in context (scale
+armour, spear, dusk river) and the face carries the beat. Both
+remakes packed to `images/`, uploaded to Drive Images, old masters
+trashed (c03-05's old Drive ID was blank in REGISTER; recovered by
+Drive search), REGISTER.csv updated. Resolved by audit/remake:
+c04-08, c03-05, c02-03.
+
+Still open for the owner: Sira at 12 older? Narrator pace? Thumbnail
 A/B/C? Mouth timing in opening v2 (0:33, 1:07–1:15, 1:32)? Pronunciations
 not yet approved.
