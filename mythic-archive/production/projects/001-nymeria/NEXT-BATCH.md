@@ -198,14 +198,12 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   10 clips), A10 (chapter 10 complete, 10 clips), A11 (chapter 11
   complete, 10 clips), A12 (chapter 12 complete, 10 clips), A13
   (chapter 13 complete, 10 clips), A14 (chapter 14 complete, 10
-  clips), A15 (chapter 15, 9 clips + Yorick lead-in in A16 — Boneway
-  sentence still blocked), A16 (chapter 16 complete, 8 clips), A17
-  (chapter 17 complete, 8 clips + Boneway fragment 2; fragment 1
-  still blocked — micro-split retry in A18); 157 clips uploaded to
-  Drive Film 001 folder; map in AUDIO.md. Still to do: Boneway
-  fragment retry; record all remaining dialogue/
-  narration lines chapter by chapter; check character lines run
-  together in nym-1, sira, garin audio. NOTE: pre-existing Drive
+  clips), A15 (chapter 15, 9 clips + Yorick lead-in in A16 + Boneway
+  fragments in A17/A18), A16 (chapter 16 complete, 8 clips), A17
+  (chapter 17 complete, 8 clips), A18 (Boneway micro-split complete;
+  final audit clean: 160 clips, trailer + chapters 1-17 all recorded).
+  Still to do: check character lines run together in nym-1, sira,
+  garin audio. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.

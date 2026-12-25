@@ -448,3 +448,21 @@ Drive IDs: a15-05b2 1NhevWkHnhFwKBbZrlpZmGlvFvUv_svj7 · a17-01
 1GPPDUMWzYzBo99f0VnSZD1yxtZ7nZsjN · a17-07
 14XFsuIXi_nqdzJnLjqc1x3njx8ZEGWHm · a17-08
 1AaPNIcV6jBHGZzjqcI6K_0EtbtCfWnE7
+
+## A18 — Boneway micro-split complete + final audit (25 Dec 2026)
+
+The blocked Boneway sentence is now fully recorded as fragments.
+Assembly order in the edit: a15-05a ("The last enemy was the
+worst... eleven years.") -> a15-05b1a ("In a mountain pass called
+the Boneway,") -> a15-05b1b-he ("He killed.") ->
+a15-05b1c-herhusband ("her husband.") -> a15-05b2 ("With his own
+hands.") -> a15-06. No narration/dialogue remains unrecorded:
+trailer + chapters 1-17 complete.
+
+- a15-05b1a-ch15-narr.mp3 — narrator — "In a mountain pass called the Boneway,"
+- a15-05b1b-he-ch15-narr.mp3 — narrator — "He killed."
+- a15-05b1c-herhusband-ch15-narr.mp3 — narrator — "her husband."
+
+Drive IDs: a15-05b1a 1tBnem_GqQxLi9Pm3-k-rVt2KSW_dJiKG ·
+a15-05b1b-he 1Q25yi9bznbRwrQVKTG65smSaQJRnZkZF · a15-05b1c-herhusband
+1MMf2sIlOv3hYZAM8LXYHFsCVNpPQlUI0
