@@ -176,3 +176,28 @@ Drive IDs: a07-01 1kacbyS6ux12fCzw3AQiZ2B8k6IH9J63w · a07-02
 17FHuO2uaXsVFPVdF8b6QNg_UxN509KkO · a07-08
 1bwOgAHh_3rYn4Aru9Ceg8I4Tpz015HpR · a07-09
 18e_QfqI8-K3svuEQSxFu9uNXcp5udcDJ
+
+## A08 — Chapter 8: The first storm (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" storm beat is an edit gap between
+a08-02 and a08-03.
+
+- a08-01-ch08-narr.mp3 — narrator — "They went out through Sarhoy..." through no business being on the sea.
+- a08-02-ch08-narr.mp3 — narrator — "It took the sea eleven days to notice."
+- a08-03-ch08-narr.mp3 — narrator — "More than a hundred boats went down that night..." through one door at a time.
+- a08-04-ch08-narr.mp3 — narrator — "When it got light, some of the captains had had enough..." through wished they were on them.
+- a08-05-ch08-narr.mp3 — narrator — "Then the sails stopped getting smaller..." through "Slavers."
+- a08-06-ch08-narr.mp3 — narrator — "They took every boat that had turned back..." through a long time.
+- a08-07-ch08-narr.mp3 — narrator — "Nymeria didn't say a word..." through she came and sat down.
+- a08-08-ch08-sira.mp3 — Sira — "Two hundred and eleven."
+- a08-09-ch08-narr.mp3 — narrator — "Behind them the red sails had already started to turn."
+
+Drive IDs: a08-01 1FfdotvN80a1XEkPbivUPRA3t1o2GGvr5 · a08-02
+1Rcv7ojcSRBXWVO7DJg65nMM29zGyl21p · a08-03
+1DkXMX_o2M5Fl78lRiZXcA6H_HLmnDUgF · a08-04
+1VE1FUltbFsE-ISzSM3mEh2oMz4x5pxCV · a08-05
+15Lp5yXX6WOXW8b9EU7r40xmMuUEjUaTL · a08-06
+1ZgstkUj5gp7747G849qvar8377o17ydF · a08-07
+1NHaJTUdd9Ze7DjzXyz7GtiEyl1NkOLBR · a08-08
+1P0FAuw372vv6cxyvQZ2goVAPMsZ6579Z · a08-09
+1MXdw6sj64hfXFF92Qn1-kBttouxfUnjV
