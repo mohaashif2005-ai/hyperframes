@@ -227,7 +227,18 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   are only "ffprobe not found" in the sandbox (no ffmpeg there and
   the proxy blocks binary downloads) — render on a machine with
   ffmpeg: `npx hyperframes render --output final.mp4` from this
-  folder. Preview: `npx hyperframes preview . --port 3002`. NOTE: pre-existing Drive
+  folder. Preview: `npx hyperframes preview . --port 3002`.
+  Assembly E04 done 25 Dec 2026: audio/pacing QA (`tools/qa_clips.py`
+  -> QA-REPORT.md). Run-together check CLOSED by measurement: 0 of
+  159 joins have <0.30 s pause between same-speaker clips (tightest
+  overall 0.24 s, different speakers); 28 internal silences >=0.8 s,
+  max 1.34 s (natural TTS beats). Pacing outliers flagged for owner
+  review in preview (mostly single-shot clips): stretched c01-18
+  (5.18x @2:10), c11-05 (2.93x @15:27), ctr-06 (1.75x @0:18);
+  compressed c11-24 (0.20x @16:41), c04-20/21 (@6:00), c15-12,
+  c16-17, c17-05, c01-19..22 cluster. No retiming applied yet —
+  owner to judge at preview timestamps, then adjust shot weights /
+  boundaries in make_edl.py and re-run EDL + film. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.
