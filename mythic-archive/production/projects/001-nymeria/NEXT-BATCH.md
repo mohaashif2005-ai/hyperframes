@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–11 complete, chapter 12 shots 01–22 (320 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 170 to go.
+- Made so far: chapters 1–12 complete (329 storyboard shots), trailer
+  (ctr) 01–10, title (cti) 01–03. 161 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -19,11 +19,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   limit). Strongest: c12-19 bowed admission, c12-20 silent hall, c12-21
   alone among boats/cairns, c12-22 loading boats. Note: the old man in
   c12-17 differs slightly from c12-18's speaker.
-- Next batch is **35**: c12-23..31 finish chapter 12 (9 shots: three
-  peoples on the beach, staying on the rock, following the voice, going
-  with Nymeria; Sira's foot in the wrong boat; hand held out, waiting
-  [no narration]; Druselka found the river; dark red sails). Refs:
-  nymeria+sira for c12-26..29.
+- Batch 35 done (25 Dec 2026): c12-23..31, chapter 12 complete. c12-28
+  declined first try (sira ref, frozen between boats); remake text-only
+  very wide from behind succeeded. Strongest: c12-29 held-out hand,
+  c12-25 Druselka leading the column, c12-31 dark red sails.
+- Next batch is **36**: chapter 13 "The last crossing" c13-01..10 (rotten
+  boats, finger through barge wall, wind blew some north to slave cities,
+  rowed in and held out wrists, nobody sings about them; barge stopped
+  bailing, Sira was twelve, climbs to roof, woman in grey cloak already
+  there). CAUTION: Sira is 12 from c13-08 — use distant/from-behind or
+  text-only older-girl description, no close-ups; aged Nymeria (grey
+  cloak in rags, white streak) may suit text-only better than nymeria ref.
 
 ## Batch 23 (done 24 Dec 2026)
 
