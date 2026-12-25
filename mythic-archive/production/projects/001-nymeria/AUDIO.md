@@ -418,3 +418,33 @@ Drive IDs: a15-05a 1_tVSV-IOoXQS86nLknIWX5EKLy6N9vvI · a16-01
 1fn1lDBhb1o0wJEEWxiwhqXUYBeMGmnQE · a16-07
 1DSBIg9TyUQTwJKvXNjZ0_2Tjm7E22EaY · a16-08
 1KbqyAGbBHp5l-LwIfJWeyMfDaf--QJ4B
+
+## A17 — Boneway fragment 2 + Chapter 17: One (25 Dec 2026)
+
+Chapter 17 complete. Its "[no narration]" beats fall inside
+a17-06/a17-07/a17-08 (consecutive narration combined) — insert
+edit gaps at those sentence boundaries. STILL PENDING a15-05b1 —
+"In a mountain pass called the Boneway, he killed her husband."
+Blocked in A15, A16 and A17 (fragment 2 "With his own hands."
+passed and is uploaded). Retry at start of A18 micro-split:
+"In a mountain pass called the Boneway," + "he killed her husband."
+
+- a15-05b2-ch15-narr.mp3 — narrator — "With his own hands."
+- a17-01-ch17-narr.mp3 — narrator — "They sat there until it was nearly light..." through hung it over the side.
+- a17-02-ch17-nymeria.mp3 — Nymeria — "What are you doing?"
+- a17-03-ch17-sira.mp3 — Sira — "Count them."
+- a17-04-ch17-narr.mp3 — narrator — "The old woman looked out at the dark water..." through say it.
+- a17-05-ch17-nymeria.mp3 — Nymeria — "One."
+- a17-06-ch17-narr.mp3 — narrator — "Then, a little way down the river..." through ever since.
+- a17-07-ch17-narr.mp3 — narrator — "The princes who came later..." through the right one.
+- a17-08-ch17-narr.mp3 — narrator — "There's a palace on the bank..." through "The river hears it."
+
+Drive IDs: a15-05b2 1NhevWkHnhFwKBbZrlpZmGlvFvUv_svj7 · a17-01
+1AoazY8d4Y10se67K_z5KzOCI5P4EGeMw · a17-02
+1BhvG8tykRlewKSWqvtgvvOj4eca1XRl6 · a17-03
+1ai85cfqEYuRGc-qkepkhJjcBDOqdTsJp · a17-04
+1JZIYFyLlr9OXdA_8f9kL5hPNMBAM2QU3 · a17-05
+1B1WwLfsNsDyWannfOI0SYaf_i7F-87Sp · a17-06
+1GPPDUMWzYzBo99f0VnSZD1yxtZ7nZsjN · a17-07
+14XFsuIXi_nqdzJnLjqc1x3njx8ZEGWHm · a17-08
+1AaPNIcV6jBHGZzjqcI6K_0EtbtCfWnE7
