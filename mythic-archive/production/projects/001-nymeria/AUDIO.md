@@ -252,3 +252,30 @@ Drive IDs: a10-01 1fW_p6Vp5tfIKGMnGGYJmwbSApNpYiuc- · a10-02
 1KGrj7g9__EPw0dUfNX4P17JB5a990xii · a10-09
 1L4C9mEzLuHs7FNfRhN7XEej5_sUVztQV · a10-10
 1SusUsbgjZ35D7lEVoSsoOBY31JO7KASH
+
+## A11 — Chapter 11: Paradise (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" beat after "There wasn't one" is an
+edit gap between a11-02 and a11-03.
+
+- a11-01-ch11-narr.mp3 — narrator — "After that, the next island looked like a trick..." through called Naath.
+- a11-02-ch11-narr.mp3 — narrator — "Everyone waited to be told the price. There wasn't one."
+- a11-03-ch11-narr.mp3 — narrator — "For the first time in more than a year..." through a word about her mother.
+- a11-04-ch11-narr.mp3 — narrator — "There were butterflies there as big as your hand..." through Tam had nine.
+- a11-05-ch11-narr.mp3 — narrator — "In the morning Tam had a fever..." through she couldn't hold him still.
+- a11-06-ch11-narr.mp3 — narrator — "Then a woman on the other side of the fire..." through they'd seen it before.
+- a11-07-ch11-narr.mp3 — narrator — "It was why nobody had ever conquered them..." through wings on Sira's wrist.
+- a11-08-ch11-nymeria.mp3 — Nymeria — "Don't move."
+- a11-09-ch11-narr.mp3 — narrator — "She blew on it, very gently..." through out of sight.
+- a11-10-ch11-narr.mp3 — narrator — "Ninety-seven."
+
+Drive IDs: a11-01 1mojUcSFkbrhiUAg2hBYToPtRvAj9NYl9 · a11-02
+1e2ZT-t8I0bJ2Y8udP5nBHojyRiFxuPiT · a11-03
+1fmtJOpBC8M7zSsAsRkW0KsKcnTv-Sr6x · a11-04
+1bg0W_gVxA6P7L5E1KIccIzBdF6eB4WFX · a11-05
+1Yzo6C6eYEJ6HBpZOkQbl8yrvhbW0f0Rf · a11-06
+1vTuRRQMlIcS2snF1SiIbRXnwqfBlWnFN · a11-07
+1QzAoNDSTxhmm4rYQK3FiIEsl17UD59Zr · a11-08
+19gA57pmfS9iMlqQDFGv98R16C6rEb_cm · a11-09
+1SxzeS_vCdiuWigRyILEmMKDT-bv_S1Zr · a11-10
+1Wjhsl0MaajckdhCbjpPxjVPVYyEFsIBX

@@ -195,9 +195,9 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   (chapter 4 complete, 7 clips), A05 (chapter 5 complete, 8 clips),
   A06 (chapter 6 complete, 10 clips), A07 (chapter 7 complete, 9
   clips), A08 (chapter 8 complete, 9 clips), A09 (chapter 9 complete,
-  10 clips), A10 (chapter 10 complete, 10 clips); 90 clips uploaded
-  to Drive Film 001 folder; map in AUDIO.md. Still to do: record all
-  remaining dialogue/
+  10 clips), A10 (chapter 10 complete, 10 clips), A11 (chapter 11
+  complete, 10 clips); 100 clips uploaded to Drive Film 001 folder;
+  map in AUDIO.md. Still to do: record all remaining dialogue/
   narration lines chapter by chapter; check character lines run
   together in nym-1, sira, garin audio. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
