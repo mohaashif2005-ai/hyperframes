@@ -205,10 +205,16 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   Assembly E01 done 25 Dec 2026: `tools/make_edl.py` built EDL.csv +
   ASSEMBLY.md — audio-led runtime 27:27 (468 film shots + 3 title,
   19 post-film note shots c17-27..45 excluded), 0 unmatched clip
-  anchors, 18 estimated cues to spot-check. Still to do: download
-  the 203 Drive-only images, check character lines run together in
-  nym-1, sira, garin audio, then generate the HyperFrames composition
-  from EDL.csv. NOTE: pre-existing Drive
+  anchors, 18 estimated cues to spot-check.
+  Assembly E02 done 25 Dec 2026: all 203 Drive-only images retrieved
+  from the Images folder and packed to local webp (images/ now holds
+  all 490 shots; EDL DRIVE_ONLY flags cleared, runtime unchanged
+  27:27). Spot-check of the 18 ESTIMATED_CUE rows: all explainable —
+  silent-marker shots ([no narration]/(pause)) or shots whose cue
+  spans two speakers matched by shortened anchor; no misassignments,
+  no EDL changes needed. Still to do: check character lines run
+  together in nym-1, sira, garin audio, then generate the HyperFrames
+  composition from EDL.csv. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.
