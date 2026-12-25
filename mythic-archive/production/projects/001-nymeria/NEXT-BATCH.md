@@ -9,12 +9,13 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–8 complete, chapter 9 shots 01–06, 08–10 (222
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 268 to go.
-- Next batch is **25**: remake c09-07 first (filter declined it in batch 24 —
-  rephrase: families embracing in relief on deck, girl standing still holding
-  her toy turtle at her side, no dancing children close-up), then c09-11 to
-  c09-19 (the thirty shells; use ref/pirate-king.jpg for the king).
+- Made so far: chapters 1–8 complete, chapter 9 shots 01–19 (232 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 258 to go.
+- Next batch is **26**: finish chapter 9 (c09-20..26: the shell in her pocket,
+  "Twenty-nine.", cut ropes, the green hell), then chapter 10 c10-01..03.
+  Before batch 27 apply c10 timing fixes (c10-10, c10-28, c10-29 under 1.5 s).
+  NOTE: ref/barge.jpg drags ruined arches into backgrounds — regenerate the
+  barge reference without ruins before using it again.
 
 ## Batch 23 (done 24 Dec 2026)
 
