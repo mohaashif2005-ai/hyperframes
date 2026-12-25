@@ -9,11 +9,12 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–10 complete, chapter 11 shots 01–19 (290 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 200 to go.
-- Next batch is **32**: c11-20..27 finish Paradise (seen it before, kindest =
-  deadliest, butterfly on Sira's wrist, "Don't move.", blown gently away,
-  gone by sunset, flutes on the beach, Ninety-seven), then c12-01..02.
+- Made so far: chapters 1–11 complete, chapter 12 shots 01–02 (300 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 190 to go.
+- Next batch is **33**: c12-03..12 (thin soil, no trees; walls built, dead
+  buried; Sira ten, then eleven, Isle of Women; slow starvation; Druselka
+  waist-deep listening, smiling; "She is calling us"). Minor flag: c11-22
+  background has stray horses.
 
 ## Batch 23 (done 24 Dec 2026)
 
