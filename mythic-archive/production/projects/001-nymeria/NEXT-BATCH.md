@@ -27,13 +27,11 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   silhouetted, aged grey-cloak Nymeria). Strongest: c13-02 finger through
   hull, c13-06 wrists at harbour, c13-07 bowed dock memorial, c13-10 grey
   cloak on roof. Weakest: c13-05 very empty sea (scale intended).
-- Next batch is **37**: c13-11..20 (cloak in rags, white streak; "How
-  many?" "Nineteen."; "Tell them forty." [no narration]; first lie Sira
-  told for her; sunrise shout; brown line on horizon, colour of old
-  bread; ugliest country; a river running out of it, poor muddy thing;
-  Sira leans over side, hand in water). Keep Sira wide/from-behind and
-  the hand-in-water shot to hull/arm, no face close-up; aged Nymeria
-  text-only.
+- Batch 37 PARTIAL (25 Dec 2026): c13-11..20 generated (text-only),
+  packed (drive-upload/batch-37/, review/batch-37.jpg, strong sheet).
+  Uploaded: c13-12 only. PENDING RETRY (rate-limited, not sent): c13-11,
+  c13-13, c13-14, c13-15, c13-16, c13-17, c13-18, c13-19, c13-20 — upload
+  those 9 to Images folder on next turn, then mark batch 37 complete.
 
 ## Batch 23 (done 24 Dec 2026)
 
