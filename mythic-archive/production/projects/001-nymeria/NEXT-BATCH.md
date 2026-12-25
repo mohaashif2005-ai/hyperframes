@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–13 complete, chapter 14 shots 01–19 (369
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 121 to go.
+- Made so far: chapters 1–13 complete, chapter 14 shots 01–29 (379
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 111 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -40,13 +40,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   c14-14 speech over burning fleet, c14-16 silent backs, c14-19 green
   barge alight. FLAG: c14-13 burning barges have dragon-head prows —
   wrong (redo candidate, explicit plain prows/mermaid carvings only).
-- Next batch is **40**: c14-20..29 (paint bubbling on mermaid's face;
-  she did something nobody did — took princess by arm; "My mother can't
-  find us now! If there's no boat, how will she find us?"; crowd quiet,
-  Nymeria opens mouth, frightened as in storm, shuts it, turns back to
-  her wedding; number was nothing, number was dark). Sira 12: shoot
-  over-her-shoulder/from-behind with grip on arm visible, no face
-  close-ups; aged Nymeria use batch-37 c13-13 image as ref.
+- Batch 40 done (25 Dec 2026): c14-20..29. Standout sequence: c14-20
+  burning mermaid, c14-22 grip from behind, c14-23/24 plea, c14-26
+  frightened face, c14-28 turning back to wedding, c14-29 dark river.
+  (Duplicate parallel upload calls auto-blocked by Arena guard — one
+  copy each in Drive.)
+- Next batch is **41**: c14-30 finishes chapter 14 ("hated her twenty-
+  seven years" — Sira from behind estranged that night), then chapter
+  15 "Six kings in golden chains" c15-01..09 (only getting started; six
+  kings, blind/mad/vulture; one at a time; knelt, sword didn't come;
+  chains of gold made; put on every beaten king; sent to wall of ice;
+  never knew why gold). Aged Nymeria ref = batch-37 c13-13 image.
 
 ## Batch 23 (done 24 Dec 2026)
 
