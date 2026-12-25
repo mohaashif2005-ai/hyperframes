@@ -85,3 +85,25 @@ Drive IDs: a03-01 1GUpV3e2JaDK_4xvxZooZI5LfdwTkJr7m · a03-02
 1SHoykGf2Qr6qDO_cX3Dm7LQxeX6aSAuc · a03-07
 1KNPvsrcrk7gbLTdyIn2cO9frXUTh1TJi · a03-08
 1zTE_tK-CxIu25tYneYw3mG_fAIfoccSV
+
+## A04 — Chapter 4: Three hundred (25 Dec 2026)
+
+Silence beats from SCRIPT.md are edit gaps between clips (no audio
+recorded for the three "[no narration]" cues; clip order preserves
+the scripted pauses).
+
+- a04-01-ch04-narr.mp3 — narrator — "It went home..." through the sentry seeing a bird.
+- a04-02-ch04-narr.mp3 — narrator — "Then he saw another."
+- a04-03-ch04-narr.mp3 — narrator — "Garin had beaten three dragons. There were three hundred."
+- a04-04-ch04-narr.mp3 — narrator — "They ran for the river..." through calling for their Mother.
+- a04-05-ch04-narr.mp3 — narrator — "The river boiled."
+- a04-06-ch04-narr.mp3 — narrator — "By morning a quarter of a million men were gone..." through "standing in the same place."
+- a04-07-ch04-narr.mp3 — narrator — "Nymeria had been right..." through "to be wrong."
+
+Drive IDs: a04-01 1I3S4y12002Mzs_laIgpKD1pSXqGX8y52 · a04-02
+1tjLDjAfBC8jsl0SicmByImAOPujUEu8L · a04-03
+1cpsrxourkZq3H2gRsGtysYEC633ArgqY · a04-04
+14CsC9D3eE_fThnrWQgonQw_FAF_XR-fK · a04-05
+1moYD7_FHsBAAOKCVq20Q_hcnpxRPiqYi · a04-06
+1ZkJDnVSZVXfRTi0FTsnjYin5M0SrhVEb · a04-07
+1iRWEzdtS330qNrPlOk74o-t0wTRkQNn3
