@@ -279,3 +279,30 @@ Drive IDs: a11-01 1mojUcSFkbrhiUAg2hBYToPtRvAj9NYl9 · a11-02
 19gA57pmfS9iMlqQDFGv98R16C6rEb_cm · a11-09
 1SxzeS_vCdiuWigRyILEmMKDT-bv_S1Zr · a11-10
 1Wjhsl0MaajckdhCbjpPxjVPVYyEFsIBX
+
+## A12 — Chapter 12: The voice (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" beat as Nymeria waits with her hand
+out is an edit gap between a12-09 and a12-10.
+
+- a12-01-ch12-narr.mp3 — narrator — "By now nobody wanted them..." through for another year.
+- a12-02-ch12-narr.mp3 — narrator — "They built walls. They buried people..." through starve.
+- a12-03-ch12-narr.mp3 — narrator — "One night, an old priestess called Druselka..." through smiling.
+- a12-04-ch12-druselka.mp3 — Druselka — "I heard her. She is calling us. Mother wants us home."
+- a12-05-ch12-narr.mp3 — narrator — "Can you imagine what that did to them?..." through what everybody was thinking.
+- a12-06-ch12-oldman.mp3 — Old Man — "You said that about Garin."
+- a12-07-ch12-nymeria.mp3 — Nymeria — "Yes. I did."
+- a12-08-ch12-narr.mp3 — narrator — "It was the same hall again..." through helped them load the boats.
+- a12-09-ch12-narr.mp3 — narrator — "In the morning there were three peoples..." through she waited.
+- a12-10-ch12-narr.mp3 — narrator — "Druselka found the river exactly where they'd left it..." through dark red sails.
+
+Drive IDs: a12-01 1-jDQlqu05A_BXKhZKLak6GJuA9F-eDIM · a12-02
+1Y64QEEzc5nXASSA8hh76lpmoDso-0tts · a12-03
+1tr95_YvAMqssadNZQV_kwB25Ib4n99dy · a12-04
+1NM2ihFBbiWoaTxxJwKiV9OB9w2UOCQ_9 · a12-05
+1wekbVQ15YP5JDUaf5IWWhFwdMHf5Agxe · a12-06
+1qHkaKWNVIYB-cF0NPgZABT-nOEZCm0ud · a12-07
+1MbwIjf9sVvsQjuQUUsvZe8xrWVOroOdf · a12-08
+1UFeXfSEF6uLfdBF7Tnq--51Gx-681flk · a12-09
+1XraO4V7_fs_XFLcDHwHXzFdCMJ9a-bVy · a12-10
+1Zy7mSGwQs8l-sunIHoRbqQHPkavTueUD
