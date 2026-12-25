@@ -127,3 +127,27 @@ Drive IDs: a05-01 1JNXYhltpEUVWKrqvwiFOIm8om2PGDaR- · a05-02
 1GwCSwKugjLjgqadJBTuaNBFl6_LsoeRr · a05-07
 1eXdiXfzVk2abn-iyUKVcq3-cG_ell6kp · a05-08
 14GbrcNvbQsoKXKET7JWjtZROcvyWMgpx
+
+## A06 — Chapter 6: Anything that floats (25 Dec 2026)
+
+- a06-01-ch06-narr.mp3 — narrator — "The dragons were nine days from Ny Sar..." through the strangest order lead-in.
+- a06-02-ch06-nymeria.mp3 — Nymeria — "Bring me everything that floats."
+- a06-03-ch06-narr.mp3 — narrator — "They brought galleys and ferries..." through doors tied together.
+- a06-04-ch06-narr.mp3 — narrator — "Sira and her mother got a place..." through never out of sight of land.
+- a06-05-ch06-narr.mp3 — narrator — "Some people wouldn't come..." through no time left to go to any more.
+- a06-06-ch06-narr.mp3 — narrator — "Nobody turned off the fountains..." through the empty square.
+- a06-07-ch06-narr.mp3 — narrator — "That night Sira climbed on to the roof..." through the woman who asked how many.
+- a06-08-ch06-sira.mp3 — Sira — "Three hundred. That's only the ones I can see."
+- a06-09-ch06-nymeria.mp3 — Nymeria — "Count them again tomorrow. Tell me if it changes."
+- a06-10-ch06-narr.mp3 — narrator — "There was only one way out to the sea..." through Garin's city.
+
+Drive IDs: a06-01 1HUa1wOTSzSV8ZwmM_3xldTkWcZ8HyALJ · a06-02
+1bkJe-6-9qmh1vUJ5t1vLR2YyCHa3Siin · a06-03
+1nCSPit5HHSYY7Vn_HSK0PzmcaNLDMvHE · a06-04
+1EVrsMnfnXgF8G201-lLDFHFPkqLk6Zx9 · a06-05
+1n9H7jDjTuMG_bTwCa5TsZ6iK4d6JTdOw · a06-06
+1alJbfX85wF2ATSYtomAH4jMo1NO-5ZKn · a06-07
+13x1sP2J4BAxee0QDFgPDuMUqHskLUl26 · a06-08
+1tgy73xRPOsLZSzDNGKPhFkW4xEf3JWhv · a06-09
+1yI3AUCnhN4vsanVIZYBntuk1VJY2nNAB · a06-10
+1odYMxqAiT8ZRB9oYi95RGspX-IhXqYZk

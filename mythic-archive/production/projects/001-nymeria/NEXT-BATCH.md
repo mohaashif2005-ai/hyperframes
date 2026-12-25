@@ -192,9 +192,10 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   voice-08. Recording started 25 Dec 2026: Audio Batch A01 (trailer +
   ch.1, 9 of 10), A02 (Sarhoy retry in 3 split clips — all passed —
   plus chapter 2 complete), A03 (chapter 3 complete, 8 clips), A04
-  (chapter 4 complete, 7 clips), A05 (chapter 5 complete, 8 clips);
-  42 clips uploaded to Drive Film 001 folder; map in AUDIO.md. Still
-  to do: record all remaining dialogue/
+  (chapter 4 complete, 7 clips), A05 (chapter 5 complete, 8 clips),
+  A06 (chapter 6 complete, 10 clips); 52 clips uploaded to Drive
+  Film 001 folder; map in AUDIO.md. Still to do: record all remaining
+  dialogue/
   narration lines chapter by chapter; check character lines run
   together in nym-1, sira, garin audio. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
