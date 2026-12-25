@@ -94,15 +94,22 @@ def groups_of(shots, title):
     return groups
 
 
-def encode_group(ff, gidx, group, title, total, title_png, workdir):
+def encode_group(ff, gidx, group, title, total, title_png, workdir, gapmap):
     out = os.path.join(workdir, f'group{gidx:02d}.mp4')
     if os.path.exists(out):
         print(f'group{gidx:02d} exists, skipping'); return out
     gstart = group[0][1]['start']
     gend = group[-1][1]['start'] + group[-1][1]['dur']
+    g0 = gstart - gapmap.get(group[0][0], 0) / FPS  # group-local t=0 incl. leading gap
     has_title = title and group[0][1]['start'] < title[1] and gend > title[0]
-    inputs, chains = [], []
+    inputs, chains, seg_labels = [], [], []
     for k, (i, s) in enumerate(group):
+        gf = gapmap.get(i, 0)
+        if gf > 0:  # timeline gap before this clip: black frames (composition shows black)
+            chains.append(
+                f"color=c=black:s={W}x{H}:r={FPS}:d={gf/FPS:.3f},trim=end_frame={gf},"
+                f"setsar=1,settb=1/{FPS}[g{k}]")
+            seg_labels.append(f'[g{k}]')
         f0 = round(s['start'] * FPS)
         frames = max(1, round((s['start'] + s['dur']) * FPS) - f0)
         inputs += ['-i', os.path.join(PROJ, s['src'])]
@@ -114,12 +121,13 @@ def encode_group(ff, gidx, group, title, total, title_png, workdir):
             f"[{k}:v]scale=2880:1620:force_original_aspect_ratio=increase,crop=2880:1620,"
             f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS},"
             f"setsar=1[v{k}]")
-    labels = ''.join(f'[v{k}]' for k in range(len(group)))
-    chains.append(f"{labels}concat=n={len(group)}:v=1:a=0[vcat]")
+        seg_labels.append(f'[v{k}]')
+    labels = ''.join(seg_labels)
+    chains.append(f"{labels}concat=n={len(seg_labels)}:v=1:a=0[vcat]")
     if has_title:
         ti = len(group)
-        t_in, t_out = title[0] + 1.2 - gstart, title[1] - 2.2 - gstart
-        inputs += ['-loop', '1', '-framerate', str(FPS), '-t', f'{gend-gstart:.2f}', '-i', title_png]
+        t_in, t_out = title[0] + 1.2 - g0, title[1] - 2.2 - g0
+        inputs += ['-loop', '1', '-framerate', str(FPS), '-t', f'{gend-g0:.2f}', '-i', title_png]
         chains.append(
             f"[{ti}:v]format=yuva420p,fade=t=in:st={t_in:.2f}:d=1.4:alpha=1,"
             f"fade=t=out:st={t_out:.2f}:d=1.4:alpha=1,setpts=PTS-STARTPTS[vtit]")
@@ -132,7 +140,7 @@ def encode_group(ff, gidx, group, title, total, title_png, workdir):
     if gstart == 0:
         fchain.append("fade=t=in:st=0:d=1.6")
     if abs(gend - total) < 0.6:
-        fchain.append(f"fade=t=out:st={gend-gstart-2.5:.2f}:d=2.5")
+        fchain.append(f"fade=t=out:st={gend-g0-2.5:.2f}:d=2.5")
     if fchain:
         chains.append(f"[{cur}]{','.join(fchain)}[vout]")
     else:
@@ -152,7 +160,7 @@ def encode_group(ff, gidx, group, title, total, title_png, workdir):
 def main():
     limit = int(sys.argv[sys.argv.index('--limit') + 1]) if '--limit' in sys.argv else None
     final_path = os.path.join(PROJ, 'final.mp4')
-    if os.path.exists(final_path) and '--force' not in sys.argv:
+    if os.path.exists(final_path) and os.path.getsize(final_path) > 10_000_000 and '--force' not in sys.argv:
         print('final.mp4 already exists:', final_path, f"{os.path.getsize(final_path)/1e6:.1f} MB",
               '(use --force to re-render)')
         return
@@ -167,24 +175,36 @@ def main():
     print(f'{len(groups)} groups')
     if limit:
         groups = groups[:limit]
-    files = [encode_group(ff, gi, g, title, total, title_png, workdir) for gi, g in enumerate(groups)]
-    if limit:
-        print('limit reached - stopping after', limit, 'group(s)'); return
-    concat_list = os.path.join(workdir, 'concat.txt')
-    with open(concat_list, 'w') as f:
-        for p in files:
-            f.write(f"file '{os.path.abspath(p)}'\n")
     video = os.path.join(workdir, 'video.mp4')
-    subprocess.run([ff, '-y', '-hide_banner', '-loglevel', 'error', '-f', 'concat', '-safe', '0',
-                    '-i', concat_list, '-c', 'copy', '-video_track_timescale', str(FPS), video], check=True)
-    print('video concatenated:', os.path.getsize(video) / 1e6, 'MB')
-    for p in files:  # free disk: groups no longer needed once concatenated
-        os.remove(p)
+    if os.path.exists(video) and os.path.getsize(video) > 1_000_000 and '--force' not in sys.argv:
+        print(f'video.mp4 exists ({os.path.getsize(video)/1e6:.1f} MB) - resuming at audio mux')
+    else:
+        gapmap = {}
+        for i in range(1, len(shots)):
+            prev_end = shots[i-1]['start'] + shots[i-1]['dur']
+            gf = round(shots[i]['start'] * FPS) - round(prev_end * FPS)
+            if gf > 0:
+                gapmap[i] = gf
+        if gapmap:
+            print('timeline gaps (frames):', {shots[i]['sid']: f for i, f in gapmap.items()})
+        files = [encode_group(ff, gi, g, title, total, title_png, workdir, gapmap) for gi, g in enumerate(groups)]
+        if limit:
+            print('limit reached - stopping after', limit, 'group(s)'); return
+        concat_list = os.path.join(workdir, 'concat.txt')
+        with open(concat_list, 'w') as f:
+            for p in files:
+                f.write(f"file '{os.path.abspath(p)}'\n")
+        subprocess.run([ff, '-y', '-hide_banner', '-loglevel', 'error', '-f', 'concat', '-safe', '0',
+                        '-i', concat_list, '-c', 'copy', '-video_track_timescale', str(FPS), video], check=True)
+        print('video concatenated:', os.path.getsize(video) / 1e6, 'MB')
+        for p in files:  # free disk: groups no longer needed once concatenated
+            os.remove(p)
     # audio: delay every clip to its start, amix (normalize off = original levels)
     inputs, chains = [], []
     for k, a in enumerate(audios):
         inputs += ['-i', os.path.join(PROJ, a['src'])]
-        chains.append(f"[{k}:a]atrim=0:{a['dur']:.2f},asetpts=PTS-STARTPTS,adelay={int(round(a['start']*1000))}:all=1[a{k}]")
+        # input 0 is video.mp4, so the k-th mp3 is stream index k+1
+        chains.append(f"[{k+1}:a]atrim=0:{a['dur']:.2f},asetpts=PTS-STARTPTS,adelay={int(round(a['start']*1000))}:all=1[a{k}]")
     chains.append(f"anullsrc=r=44100:cl=stereo:d={total:.2f}[sil]")
     labels = '[sil]' + ''.join(f'[a{k}]' for k in range(len(audios)))
     chains.append(f"{labels}amix=inputs={len(audios)+1}:normalize=0:duration=first,atrim=0:{total:.2f}[aout]")
