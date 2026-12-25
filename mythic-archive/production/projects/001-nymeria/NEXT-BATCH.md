@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–16 complete, chapter 17 shots 01–03 (448
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 42 to go.
+- Made so far: chapters 1–16 complete, chapter 17 shots 01–13 (458
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 32 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -83,16 +83,25 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   fleet drifts to tall-ships/galleons; c17-02 Sira hair tied back and
   aged foreground larger than intended. One upload (c16-35) needed a
   retry after a malformed parents field; all 10 in Drive once each.
-- Next batch is **48**: c17-04..13 (took down the lamp, lit it, hung
-  it over the side; "What are you doing?" "Count them."; old woman
-  looked out at the dark water; took a while — "One."; somebody else
-  woke, saw the light, lit theirs; and somebody after that — Nymeria
-  died soon after, had one son; anywhere else he'd have had the
-  throne; she gave it to her eldest daughter, as on the river; in
-  Dorne ever since; princes tried to ban the old language). Dawn
-  present boat for 04..09 (aged ref; adult Sira back/side), then
-  text-only symbolic wides for 10..13 (empty seat, daughter at the
-  tiller/seat, Dorne hall, decree scrolls) — keep faces distant.
+- Batch 48 done (25 Dec 2026): c17-04..13. Dawn lamp sequence (aged
+  ref 05..07) then symbolic text-only wides (lamps multiplying, empty
+  seat, daughter seated, Dorne river, decree scrolls). Strongest:
+  c17-04, 05, 06, 09, 10, 13. Flags: c17-07 closer portrait than
+  intended (raised finger reads scolding); c17-08 second lamp nearly
+  invisible; c17-10/11 halls read gothic/church-like; c17-12 palms +
+  North-African town drift. A duplicate upload call for c17-04 was
+  auto-blocked by the still-running guard — one copy in Drive.
+- Next batch is **49**: c17-14..23 (orphans speaking quietly on
+  boats at night for a thousand years; empire with 300 dragons blew
+  itself apart; nothing left but smoke — c17-16 is 4.2 s, old
+  under-1.5 list stale; a thousand years after the fire, an ugly
+  little boat around a bend in the greatest river; the couple who
+  work it are orphans; born on the wrong river, come back to the
+  right one; palace on the bank, pink and green; roof fallen in,
+  purple moss in the fountains; beside the boat the water begins to
+  lift; huge, horned, older than any of this). All text-only wides,
+  faces distant/backs; c17-23 creature = horns/back above waterline
+  only, no full face yet, scale over detail.
 
 ## Batch 23 (done 24 Dec 2026)
 
