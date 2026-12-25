@@ -9,9 +9,9 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–16 complete, chapter 17 shots 01–35 and
-  39–43 (485 storyboard shots), trailer (ctr) 01–10, title (cti)
-  01–03. 5 to go: c17-36..38 remakes + c17-44..45.
+- Made so far: ALL chapters 1–17 complete (490 storyboard shots),
+  trailer (ctr) 01–10, title (cti) 01–03. 0 to go — picture
+  production complete (25 Dec 2026).
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -114,16 +114,15 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   Flags: c17-34 tall-ship drift; c17-39 chains read dark/rope-like.
   A duplicate upload call for c17-42 was auto-blocked (one copy).
   REGISTER has NOT-MADE rows for 36..38 — replace them in batch 52.
-- Next batch is **52 (FINAL)**: remakes c17-36 food warm, c17-37
-  nobody-there empty street, c17-38 girl counting lamps (wide from
-  behind); then c17-44 (new voices needed: empty chairs + blank
-  scrolls at a cabin table) and c17-45 (owner hears two choices:
-  two boats side by side at dawn). Spare slots (5): remake the
-  worst recorded flags — c16-31 Egyptian ruins (black-stone Yeen
-  shore instead), c14-13 dragon prows (plain prows), c15-01 garbled
-  map lettering (blank map), c17-08 invisible second lamp, c16-35
-  faint tears/oversized lantern. For remakes: upload new file, trash
-  the old Drive file, REPLACE its REGISTER row id (no duplicates).
+- Batch 52 done (25 Dec 2026) — FINAL batch, shot list complete:
+  remakes c17-36/37/38 (batch 51 failures), new c17-44/45, and five
+  flag remakes (c16-31 no ruins, c14-13 plain prows, c15-01 blank
+  map, c17-08 lampsnow visible, c16-35 small distant lantern). All
+  10 generated, sharpened, packed, uploaded; the five superseded
+  originals trashed in Drive; REGISTER rows replaced (no NOT-MADE
+  rows remain). Remaining flags for edit phase only: c17-38 girl
+  still near-invisible in a very dark wide; c17-44 cabin porthole;
+  c16-37 tall-ship fleet; plus the standing timing-fix list below.
 
 ## Batch 23 (done 24 Dec 2026)
 
