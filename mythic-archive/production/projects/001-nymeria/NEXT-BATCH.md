@@ -9,11 +9,12 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–9 complete, chapter 10 complete except c10-32
-  (270 storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 220 to go.
-- Next batch is **30**: remake c10-32 WIDE first (Sira from behind/side on
-  barge roof at night gazing upriver, turtle at her side, no close-up, no
-  mother reference), then chapter 11 "Paradise" c11-01..09.
+- Made so far: chapters 1–10 complete, chapter 11 shots 01–09 (280 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 210 to go.
+- Next batch is **31**: c11-10..19 (butterflies landing on still children,
+  the game, Tam's nine, fever-dancing horror, islanders weeping, the
+  butterfly on Sira's wrist, "Don't move."). Keep the dance uncanny, never
+  graphic.
 
 ## Batch 23 (done 24 Dec 2026)
 
