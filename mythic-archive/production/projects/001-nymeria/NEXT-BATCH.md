@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–16 complete, chapter 17 shots 01–23 (468
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 22 to go.
+- Made so far: chapters 1–16 complete, chapter 17 shots 01–33 (478
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 12 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -97,17 +97,24 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   c17-17 boat is a near-speck at the bend; c17-20 palace has green
   domes (Mughal drift); c17-23 horns read detached/bull-like on a
   rocky shell-back (no face shown, as planned).
-- Next batch is **50**: c17-24..33 (it opens one eye, wooden turtle
-  hanging by the tiller — use ref/toy-turtle.jpg for c17-25 smooth
-  turtle detail; "The river hears it"; then the closing meta lines:
-  end screen / so was Yeen / what was under the stone / made-up
-  evidence (shells + lamp count) / Nymeria to Yeen / night on Sira's
-  boat / books list). READ the script tail (end-screen + thumbnail
-  production notes) before generating; these are end-card images —
-  prompt NO readable text, leave negative space for edit overlay;
-  c17-24 creature eye = detail of huge eye at waterline beside the
-  boat, not a full monster face; evidence shots = tabletop shells/
-  lamps and blank blurred book pages.
+- Batch 50 done (25 Dec 2026): c17-24..33. Creature eye + tiller
+  turtle (ref), held-breath river, three end-screen frames with
+  negative space, evidence tabletop, boat to Yeen, night boat, closed
+  tomes. Strongest: c17-24 eye, c17-25 turtle, c17-30 shells/lamps.
+  Flags: c17-29 very dark, figures tiny at top edge; c17-31 wall
+  reads medieval-castle; c17-33 has a ship porthole. One upload
+  (c17-30) needed a retry after a typo'd field; all 10 in Drive once.
+- Next batch is **51**: c17-34..43 — the hook/title/thumbnail concept
+  lines from the script tail, as NO-TEXT images with negative space:
+  burning fleet wide (chosen hook), lamps lit facade, food warm
+  interior, empty city street, little girl counting lamps from
+  behind (very wide/distant), six kings in golden chains wide,
+  thumbnail A (woman back + child holding sleeve, burning fleet),
+  thumbnail B (black city lit, nobody), thumbnail C (SQUARE golden
+  cage in yellow fog, hand on bars), voices = closing river sunrise.
+  Then batch 52 finishes c17-44..45 (production-meta lines) — spare
+  generation slots there can remake the worst flags (c16-31 Egyptian
+  ruins first) if the owner wants.
 
 ## Batch 23 (done 24 Dec 2026)
 
