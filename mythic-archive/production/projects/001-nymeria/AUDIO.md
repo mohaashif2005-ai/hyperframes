@@ -201,3 +201,27 @@ Drive IDs: a08-01 1FfdotvN80a1XEkPbivUPRA3t1o2GGvr5 · a08-02
 1NHaJTUdd9Ze7DjzXyz7GtiEyl1NkOLBR · a08-08
 1P0FAuw372vv6cxyvQZ2goVAPMsZ6579Z · a08-09
 1MXdw6sj64hfXFF92Qn1-kBttouxfUnjV
+
+## A09 — Chapter 9: Thirty (25 Dec 2026)
+
+- a09-01-ch09-narr.mp3 — narrator — "They'd been drinking rainwater..." through the pirate kings' feast.
+- a09-02-ch09-narr.mp3 — narrator — "They had an offer..." through Sira's mother crying with relief.
+- a09-03-ch09-narr.mp3 — narrator — "The kings would take the ships..." through a row of thirty shells.
+- a09-04-ch09-pirateking.mp3 — Pirate King — "Every year. For each of us. Young ones."
+- a09-05-ch09-narr.mp3 — narrator — "Nobody spoke. And this is the part I keep coming back to."
+- a09-06-ch09-narr.mp3 — narrator — "Some of them looked at Nymeria..." through working it out.
+- a09-07-ch09-narr.mp3 — narrator — "There were thousands of children in that fleet..." through doing the sum.
+- a09-08-ch09-narr.mp3 — narrator — "She looked down at the row of shells..." through pocketing one.
+- a09-09-ch09-nymeria.mp3 — Nymeria — "Twenty-nine. You'll have to start again without us."
+- a09-10-ch09-narr.mp3 — narrator — "They cut the ropes before the tide turned..." through the green hell.
+
+Drive IDs: a09-01 1wV_pUcc_niv9t4K0YFvE7AsOeslUNH1p · a09-02
+1YTFtallPvkURqH7VE-I7QEEV6CBT20hm · a09-03
+1mTHVf9vDyA2CSErBxVasg5ExqRojfKXX · a09-04
+10kE2v4iDAzXl8_xfqZw-QIr8f3hUNc3e · a09-05
+1yEDsi_32pxvVt0spZCIdpPMwxA5x_wQK · a09-06
+124T5LRb8xdwy2lHsWV-dMA5IMNa1ExFt · a09-07
+1Xra_rjt4SQj0mJEGIACgNyEsNqiMDWrb · a09-08
+1A8mG1nSWtbDQnu1x2fIK6yjqk7O8bpl1 · a09-09
+1FiPkZymXxQD43lGkCctSAVk4NXBGOdnf · a09-10
+1Tc8S8gmieSd7JfFROnvUFzK0I1zw7Qo4
