@@ -42,6 +42,32 @@ python3 ../../tools/make_film.py   # index.html + assets/gsap.min.js
 npx hyperframes lint
 ```
 
+## Sandbox render without Chrome (added 25 Dec 2026)
+
+`../../tools/render_film_ffmpeg.py` renders the same locked timeline
+with ffmpeg alone — no Chrome needed. It parses `index.html`
+(shots/timings/audio), applies the alternating Ken Burns 1.03↔1.10,
+title card, head/tail fades, encodes 12 resumable groups
+(`render-work/`, CRF 16, preset fast, ~8 Mbps, 1920×1080p30),
+concatenates, and muxes the 160 clips at their CLIPS starts into
+`final.mp4` (~1.7 GB). ffmpeg comes from the PyPI wheel:
+
+```bash
+pip install imageio-ffmpeg   # or use the preinstalled binary it provides
+python3 ../../tools/render_film_ffmpeg.py            # full render
+python3 ../../tools/render_film_ffmpeg.py --limit 1  # smoke test group 0
+```
+
+This is the fix for the dead end where sandbox renders were blocked
+(Chrome downloads + GitHub ffmpeg binaries are proxy-blocked; PyPI
+is allowlisted). Do not re-attempt those downloads — use this script.
+
+Upload note: the Drive connector caps single-file uploads at 100 MB,
+so a ~1.7 GB `final.mp4` cannot go up as one file through it. Options:
+split into ≤100 MB parts in Drive (lossless reassembly with `cat`),
+Supabase Storage (once connected), or a GitHub Release asset (≤2 GB,
+but this repo is public). `final.mp4` + `render-work/` are gitignored.
+
 ## Preview without rendering
 
 ```bash

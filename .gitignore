@@ -215,3 +215,6 @@ mythic-archive/ref/
 mythic-archive/production/projects/001-nymeria/images/
 
 mythic-archive/drive-upload/
+# rendered film + ffmpeg render intermediates (never commit: ~1.7GB)
+mythic-archive/production/projects/001-nymeria/final.mp4
+mythic-archive/production/projects/001-nymeria/render-work/
