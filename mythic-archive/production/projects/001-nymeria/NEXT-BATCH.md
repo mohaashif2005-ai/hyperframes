@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–12 complete, chapter 13 shots 01–10 (339
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 151 to go.
+- Made so far: chapters 1–12 complete, chapter 13 shots 01–20 (349
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 141 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -27,11 +27,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   silhouetted, aged grey-cloak Nymeria). Strongest: c13-02 finger through
   hull, c13-06 wrists at harbour, c13-07 bowed dock memorial, c13-10 grey
   cloak on roof. Weakest: c13-05 very empty sea (scale intended).
-- Batch 37 PARTIAL (25 Dec 2026): c13-11..20 generated (text-only),
-  packed (drive-upload/batch-37/, review/batch-37.jpg, strong sheet).
-  Uploaded: c13-12 only. PENDING RETRY (rate-limited, not sent): c13-11,
-  c13-13, c13-14, c13-15, c13-16, c13-17, c13-18, c13-19, c13-20 — upload
-  those 9 to Images folder on next turn, then mark batch 37 complete.
+- Batch 37 done (25 Dec 2026): c13-11..20 all uploaded (9 retried after
+  rate-limit). Strongest: c13-11/c13-13 aged Nymeria profiles, c13-20 hand
+  in muddy sweet water.
+- Next batch is **38**: c13-21 finishes chapter 13 ("She tasted it. It was
+  sweet." — keep to hand/water/side profile, no face close-up), then
+  chapter 14 "She burned the ships" c14-01..09 (army waiting on beach,
+  Dorne's score of kings, Mors Martell walks down alone, patched cloak,
+  singers say love at first sight, he looked past her, thousands of women
+  who outlived dragons/storms/hell, nowhere left to run, he had land and
+  needed an army). New character Mors Martell text-only (sun-browned
+  Dornish lord, patched dark cloak) — keep consistent.
 
 ## Batch 23 (done 24 Dec 2026)
 
