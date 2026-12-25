@@ -116,7 +116,6 @@ def encode_group(ff, gidx, group, title, total, title_png, workdir):
             f"setsar=1[v{k}]")
     labels = ''.join(f'[v{k}]' for k in range(len(group)))
     chains.append(f"{labels}concat=n={len(group)}:v=1:a=0[vcat]")
-    last = "[vcat]"
     if has_title:
         ti = len(group)
         t_in, t_out = title[0] + 1.2 - gstart, title[1] - 2.2 - gstart
@@ -124,11 +123,10 @@ def encode_group(ff, gidx, group, title, total, title_png, workdir):
         chains.append(
             f"[{ti}:v]format=yuva420p,fade=t=in:st={t_in:.2f}:d=1.4:alpha=1,"
             f"fade=t=out:st={t_out:.2f}:d=1.4:alpha=1,setpts=PTS-STARTPTS[vtit]")
-        last = f"[vcat][vtit]overlay=0:0:eof_action=endall[vov]"
+        chains.append("[vcat][vtit]overlay=0:0:eof_action=endall[vov]")
         cur = 'vov'
     else:
         cur = 'vcat'
-    chains.append(last)
     # head / tail black fades (group-local times)
     fchain = []
     if gstart == 0:
