@@ -247,9 +247,24 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   render hand-off written to RENDER.md (needs Chrome + ffmpeg on
   owner machine; sandbox has neither and proxy blocks downloads).
   Remaining optional owner items: listen-through in preview,
-  thumbnail A/B/C choice, edit-phase picture flags (c17-44, c16-37). NOTE: pre-existing Drive
+  thumbnail A/B/C choice. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
+  Edit-phase picture-flag review done 25 Dec 2026 (Batch 54): remade
+  c13-21 (dark loose curls, tasting river water), c15-10 (human-scale
+  golden chain in snow), c16-23 (ringless hands, knife on unbroken wet
+  slab), c16-26 (ancient ruined black-stone towers with scattered
+  lamps), c16-37 (humble ancient barges, no galleons), c17-07 (aged
+  Nymeria from the batch-37 aged ref: silver braid, hand flat on rail,
+  no pointing; first batch-54 attempt read middle-aged and was
+  rejected/regenerated), c17-10 (round arches, flat timber hall, no
+  gothic), c17-20 (pink palace, green tile roofs, no domes/minarets).
+  All eight packed to `images/` WebPs (490 total, all >=2000 px),
+  uploaded to Drive Images, old masters trashed, REGISTER.csv updated
+  with the new IDs. Acceptable without remake: c16-07, c16-14, c16-17,
+  c16-20, c17-02, c17-11, c17-17, c17-23. c17-12 remains historically
+  flagged and was not reviewed in this pass. Post-film pseudo-shots
+  c17-27..c17-45 stay excluded (POSTFILM_EXCLUDED) and were not remade.
 - Recheck YouTube disclosure policy; no 4K tested yet.
 
 ## Open questions for the owner (do not block batches)
