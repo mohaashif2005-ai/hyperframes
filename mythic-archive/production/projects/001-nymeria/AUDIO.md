@@ -107,3 +107,23 @@ Drive IDs: a04-01 1I3S4y12002Mzs_laIgpKD1pSXqGX8y52 · a04-02
 1moYD7_FHsBAAOKCVq20Q_hcnpxRPiqYi · a04-06
 1ZkJDnVSZVXfRTi0FTsnjYin5M0SrhVEb · a04-07
 1iRWEzdtS330qNrPlOk74o-t0wTRkQNn3
+
+## A05 — Chapter 5: The golden cage (25 Dec 2026)
+
+- a05-01-ch05-narr.mp3 — narrator — "They didn't kill Garin..." through hanging him high so he wouldn't miss anything.
+- a05-02-ch05-narr.mp3 — narrator — "Then they brought out the families..." through shaking the cage.
+- a05-03-ch05-narr.mp3 — narrator — "When the sun went down, Garin spoke..." through talking to the water.
+- a05-04-ch05-garin.mp3 — Garin — "Mother. They are in your house."
+- a05-05-ch05-narr.mp3 — narrator — "The soldiers laughed..." through "That night the river began to rise."
+- a05-06-ch05-narr.mp3 — narrator — "It came without rain..." through the yellow fog.
+- a05-07-ch05-narr.mp3 — narrator — "One of the soldiers scratched his hand..." through tapping it on the wall.
+- a05-08-ch05-narr.mp3 — narrator — "It clicked, like stone..." through nobody laughing by dawn.
+
+Drive IDs: a05-01 1JNXYhltpEUVWKrqvwiFOIm8om2PGDaR- · a05-02
+1Q3ISIGRHp-heNqjrY8MeJG2gu-KA3iy2 · a05-03
+1Eh39MdRZ-wBlTdk6u8KINPqU45KOL4By · a05-04
+1VVeM8VYGIgyAQaIIZ4RyVX7cGpmtR7yd · a05-05
+1AMXXJgqljJp6YqS4NMJJvFnHbKdW49aj · a05-06
+1GwCSwKugjLjgqadJBTuaNBFl6_LsoeRr · a05-07
+1eXdiXfzVk2abn-iyUKVcq3-cG_ell6kp · a05-08
+14GbrcNvbQsoKXKET7JWjtZROcvyWMgpx
