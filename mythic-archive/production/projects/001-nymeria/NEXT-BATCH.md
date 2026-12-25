@@ -9,12 +9,11 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–9 complete, chapter 10 shots 01–22 (261 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 229 to go.
-- Next batch is **29**: c10-23..32 — finish chapter 10 (loom, hundreds of lit
-  lamps, nobody there, "a city so evil that even the jungle would not
-  enter", Nymeria calls everyone back and forbids looking). Check c10-28/29
-  durations in SHOTS.txt while reading cues.
+- Made so far: chapters 1–9 complete, chapter 10 complete except c10-32
+  (270 storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 220 to go.
+- Next batch is **30**: remake c10-32 WIDE first (Sira from behind/side on
+  barge roof at night gazing upriver, turtle at her side, no close-up, no
+  mother reference), then chapter 11 "Paradise" c11-01..09.
 
 ## Batch 23 (done 24 Dec 2026)
 
