@@ -333,3 +333,30 @@ Drive IDs: a13-01 1u34WBQM32NyJM1RanAIPj5TRiGX6YI0t · a13-02
 1dLLf7-aC7cItJYR_XqSYgZjuWc2_toxB · a13-09
 1vaJ0QRfpvVAfpwzhOaoWxytpgUIgTbNA · a13-10
 18OX5MSnu-XKSL9xBde5C12CNRpoOBvoQ
+
+## A14 — Chapter 14: She burned the ships (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" beat after the order is an edit gap
+between a14-03 and a14-04.
+
+- a14-01-ch14-narr.mp3 — narrator — "There was an army waiting on the beach..." through the sea.
+- a14-02-ch14-narr.mp3 — narrator — "One man walked down to the water alone..." through hell itself.
+- a14-03-ch14-narr.mp3 — narrator — "He had land, and he needed an army..." through she gave the order.
+- a14-04-ch14-narr.mp3 — narrator — "The galleys went first..." through green and blue.
+- a14-05-ch14-nymeria.mp3 — Nymeria — "Our wanderings are at an end..." through live and die.
+- a14-06-ch14-narr.mp3 — narrator — "Half of them cheered..." through nobody had asked them.
+- a14-07-ch14-narr.mp3 — narrator — "Sira pushed through the crowd..." through by the arm.
+- a14-08-ch14-sira.mp3 — Sira — "My mother can't find us now!..." through find us?
+- a14-09-ch14-narr.mp3 — narrator — "Everybody near them went quiet..." through her wedding.
+- a14-10-ch14-narr.mp3 — narrator — "The number was nothing..." through twenty-seven years.
+
+Drive IDs: a14-01 1Rxg49B3WuLjgLB6tIEJJfXi8GLGItQo5 · a14-02
+1bxHXgAybxcVMlMkzhrXA7cE6HeE7YrWH · a14-03
+1gjLnqPNX4qKVd7tU20QF4vWoVY9QdUBi · a14-04
+1cNgG7WPCD8fI0Nv88GQaBgsUVGAYUa8Y · a14-05
+1vMbDLYdNPF1dSB3ODBg0-1G3xzDKchB2 · a14-06
+1-LZs1EQn10Jg3G827G8hN4wy14ljJH16 · a14-07
+1blFnn7A8ZjoQFNv_3eYBp2CjbEUhsulO · a14-08
+1f7HXAHurzn1B_J0b1ciaoHLJ3vrMLjy8 · a14-09
+1W1UVRWFtbJdxC7aAQJaLhjYCtls16I7b · a14-10
+1xzJEe5OJMvXXacm324du-uSFw0b3DSge
