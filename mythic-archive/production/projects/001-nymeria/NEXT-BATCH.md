@@ -11,10 +11,12 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 - 490 shots total, film length about 40:11, average shot 4.7 s.
 - Made so far: chapters 1–11 complete, chapter 12 shots 01–02 (300 storyboard
   shots), trailer (ctr) 01–10, title (cti) 01–03. 190 to go.
-- Next batch is **33**: c12-03..12 (thin soil, no trees; walls built, dead
-  buried; Sira ten, then eleven, Isle of Women; slow starvation; Druselka
-  waist-deep listening, smiling; "She is calling us"). Minor flag: c11-22
-  background has stray horses.
+- Batch 33 PARTIAL (25 Dec 2026): c12-03..12 generated, sharpened, packed
+  (drive-upload/batch-33/, review/batch-33.jpg). Uploaded to Drive: c12-03,
+  04, 06, 07, 09. PENDING RETRY (rate-limited, not sent): c12-05, c12-08,
+  c12-10, c12-11, c12-12 — upload those 5 to Images folder on next turn,
+  then mark batch 33 complete. Minor flags: c11-22 stray horses in
+  background; c12-08 foreground grain jars lie on their sides.
 
 ## Batch 23 (done 24 Dec 2026)
 
