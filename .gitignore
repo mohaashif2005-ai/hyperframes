@@ -208,3 +208,8 @@ chrome/
 # Python bytecode from running skill scripts
 __pycache__/
 *.pyc
+
+# Mythic Archive film workspace: text/tools are versioned here for now;
+# reference/image binaries live in the private backup + Drive (see BACKUP.md).
+mythic-archive/ref/
+mythic-archive/production/projects/001-nymeria/images/
