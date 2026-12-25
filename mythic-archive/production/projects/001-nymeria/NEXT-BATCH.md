@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–12 complete (329 storyboard shots), trailer
-  (ctr) 01–10, title (cti) 01–03. 161 to go.
+- Made so far: chapters 1–12 complete, chapter 13 shots 01–10 (339
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 151 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -23,13 +23,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   declined first try (sira ref, frozen between boats); remake text-only
   very wide from behind succeeded. Strongest: c12-29 held-out hand,
   c12-25 Druselka leading the column, c12-31 dark red sails.
-- Next batch is **36**: chapter 13 "The last crossing" c13-01..10 (rotten
-  boats, finger through barge wall, wind blew some north to slave cities,
-  rowed in and held out wrists, nobody sings about them; barge stopped
-  bailing, Sira was twelve, climbs to roof, woman in grey cloak already
-  there). CAUTION: Sira is 12 from c13-08 — use distant/from-behind or
-  text-only older-girl description, no close-ups; aged Nymeria (grey
-  cloak in rags, white streak) may suit text-only better than nymeria ref.
+- Batch 36 done (25 Dec 2026): c13-01..10 text-only (12yo Sira distant/
+  silhouetted, aged grey-cloak Nymeria). Strongest: c13-02 finger through
+  hull, c13-06 wrists at harbour, c13-07 bowed dock memorial, c13-10 grey
+  cloak on roof. Weakest: c13-05 very empty sea (scale intended).
+- Next batch is **37**: c13-11..20 (cloak in rags, white streak; "How
+  many?" "Nineteen."; "Tell them forty." [no narration]; first lie Sira
+  told for her; sunrise shout; brown line on horizon, colour of old
+  bread; ugliest country; a river running out of it, poor muddy thing;
+  Sira leans over side, hand in water). Keep Sira wide/from-behind and
+  the hand-in-water shot to hull/arm, no face close-up; aged Nymeria
+  text-only.
 
 ## Batch 23 (done 24 Dec 2026)
 
