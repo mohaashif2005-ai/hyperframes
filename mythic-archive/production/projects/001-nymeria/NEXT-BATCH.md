@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–13 complete, chapter 14 shots 01–29 (379
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 111 to go.
+- Made so far: chapters 1–14 complete, chapter 15 shots 01–09 (389
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 101 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -45,12 +45,16 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   frightened face, c14-28 turning back to wedding, c14-29 dark river.
   (Duplicate parallel upload calls auto-blocked by Arena guard — one
   copy each in Drive.)
-- Next batch is **41**: c14-30 finishes chapter 14 ("hated her twenty-
-  seven years" — Sira from behind estranged that night), then chapter
-  15 "Six kings in golden chains" c15-01..09 (only getting started; six
-  kings, blind/mad/vulture; one at a time; knelt, sword didn't come;
-  chains of gold made; put on every beaten king; sent to wall of ice;
-  never knew why gold). Aged Nymeria ref = batch-37 c13-13 image.
+- Batch 41 done (25 Dec 2026): c14-30 + c15-01..09, chapter 14 complete.
+  Strongest: c15-05 sword didn't come, c15-06 forge, c15-07 chain placed,
+  c15-08/09 ice wall. Minor flag: c15-01 map shows garbled lettering.
+- Next batch is **42**: c15-10..19 ("But you do"; Yorick Yronwood the
+  Bloodroyal, eleven years; Boneway pass, kills her husband Mors —
+  aftermath, no gore; four daughters, no husband, no ships; war in a
+  country not hers; lords wait for her to run; nothing to run in; two
+  years later Yorick kneels in dust; laughed-at girl won; ruled 27
+  years, dozen murder attempts). Aged Nymeria ref as before; keep
+  Boneway non-graphic; daughters distant/wide only.
 
 ## Batch 23 (done 24 Dec 2026)
 
