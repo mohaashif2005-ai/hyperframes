@@ -120,9 +120,13 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   map, c17-08 lampsnow visible, c16-35 small distant lantern). All
   10 generated, sharpened, packed, uploaded; the five superseded
   originals trashed in Drive; REGISTER rows replaced (no NOT-MADE
-  rows remain). Remaining flags for edit phase only: c17-38 girl
-  still near-invisible in a very dark wide; c17-44 cabin porthole;
-  c16-37 tall-ship fleet; plus the standing timing-fix list below.
+  rows remain). Remaining flags for edit phase only: c17-44 cabin
+  porthole; c16-37 tall-ship fleet.
+- Batch 53 done (25 Dec 2026): c17-38 remade brighter (girl silhouette
+  readable, arm raised counting the far lamp row, blue-hour light);
+  uploaded, old batch-52 file trashed, REGISTER row replaced. Minor
+  flag: far-bank lamps/boats lean slightly modern. Timing audit done
+  (see below) and the five missing character voices registered.
 
 ## Batch 23 (done 24 Dec 2026)
 
@@ -163,12 +167,15 @@ then make c09-01 to c09-10.
   Drive "Images", show the review sheet, then commit + push the whole
   mythic-archive folder to the private backup repo.
 
-## Timing fixes still to apply in SHOTS.txt (before their batches)
+## Timing audit (25 Dec 2026, after picture completion)
 
-Over 14 s: ctr-04, ctr-10, c17-29. (c04-21 at 15.2 s is a deliberate hold.)
-Under 1.5 s: c01-07, c01-15, c02-07, c10-10, c10-28, c10-29, c11-26, c12-04,
-c12-05, c12-19, c13-12, c13-23, c15-03, c15-04, c15-14, c16-29, c17-06, c17-16.
-Then run tools/shots.py to refresh STORYBOARD.csv.
+DONE: audited STORYBOARD.csv durations — no shot is under 1.5 s, and
+the only shot over 14 s is c04-21 at 15.2 s, a deliberate hold. The
+old fix list above (ctr-04, ctr-10, c17-29 over; c01-07 etc. under)
+is stale and retired. tools/shots.py rerun 25 Dec: 490 shots,
+40:34 total, 1.6–15.2 s, average 5.0 s. Its "made" column counts
+only local webp files (287) — the pre-rebuild pictures are
+Drive-only, so REGISTER.csv remains the authority for all 490.
 
 ## Edit-phase notes (later chapters)
 
@@ -179,8 +186,12 @@ Then run tools/shots.py to refresh STORYBOARD.csv.
 - c06-05: warm the white marble to match c06-04.
 - c04-09: lift in the grade.
 - s02-02: crop top 10%.
-- Record Dav, mother, pirate king, Druselka and old man voices plus new
-  narration; check character lines run together in nym-1, sira, garin audio.
+- Voices registered 25 Dec 2026: narrator voice-00, Nymeria voice-01,
+  Sira voice-02, Garin voice-03 (earlier), Dav voice-04, Mother
+  voice-05, Pirate King voice-06, Druselka voice-07, Old Man
+  voice-08. Still to do: record all dialogue/narration lines with
+  these voices; check character lines run together in nym-1, sira,
+  garin audio.
 - Recheck YouTube disclosure policy; no 4K tested yet.
 
 ## Open questions for the owner (do not block batches)
