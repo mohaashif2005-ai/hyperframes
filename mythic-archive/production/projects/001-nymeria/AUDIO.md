@@ -43,3 +43,25 @@ a01-02 1uDDGSfvrVluJIJWT3wK_7DOPytlMTSu_ · a01-03
 12f3BkP3QYfPHrkFCQnHslUmGFdFQLgEi · a01-08
 11FFKAqgPop-bJ0-q4rF3MxTUwvrY8sQz · a01-09
 1Vabnl5TlAWIZ6AdzZ_uOQDF2SC9JTP6-
+
+## A02 — Ch.1 completion + Chapter 2 (25 Dec 2026)
+
+Sarhoy retry (split worked): a02-01 "Their neighbours were the
+Valyrians..." / a02-02 "They killed its soldiers..." + salt /
+a02-03 "They sold its children..." + spear + send them.
+Chapter 2: a02-04 narr intro Garin · a02-05 GARIN "We shall all be
+slaves..." · a02-06 narr "And he was right..." · a02-07 NYMERIA
+"This is a war we cannot hope to win." · a02-08 narr quiet/laughed/
+swords at feet · a02-09 narr captains cheering · a02-10 narr
+armoury gate, turtle shield, only one not waving.
+
+Drive IDs: a02-01 1nQZ1vlHIwIqhsmSSMxM92cd3VLcF27Gu · a02-02
+16JoawBgSY3PZgttzeZo_1vMWB7fu0TBQ · a02-03
+1puieu3PMQ3Cg_LnptDrJCbRC_IEHxECP · a02-04
+1Ws5I7Lez4BqAUBz1eL1_T_YzalE3qv1B · a02-05
+1mro6aJ9kLPjVKvZ-pXau4Z05oX-7NNL7 · a02-06
+1S5-D7VK8wIsKPBcvYJpp7elX6868ehxC · a02-07
+1BqI1F6HdWBmduWNBlV6hxXOJ7gfMQwfG · a02-08
+1TjefY78kCNPpKfSWSSboAH3q0gxfXLmz · a02-09
+1T9PTiLNA9j-8O5-v07k1Ot2zkOtuTdcJ · a02-10
+1g5xzbNP44j-bRy8ky1UL0YAUvx9tvEx9
