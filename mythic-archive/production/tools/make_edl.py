@@ -291,6 +291,7 @@ def main():
 
     # --- timeline ---
     rows = []
+    clip_rows = []
     clip_cursor = 0.0
     timeline = {}   # clip_idx -> (in, out)
     title_in = None
@@ -320,6 +321,11 @@ def main():
         t_in = clip_cursor
         t_out = t_in + window
         timeline[idx] = (t_in, t_out)
+        clip_rows.append({
+            "clip": clip["file"], "speaker": clip["speaker"],
+            "start": f"{t_in:.2f}", "seconds": f"{clip['seconds']:.2f}",
+            "gap_after": f"{gap:.1f}", "window_out": f"{t_out:.2f}",
+        })
         assigned = shots_by_clip.get(idx, [])
         if not assigned:
             clips_without_shots.append(clip["file"])
@@ -370,6 +376,12 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
+
+    clips_out = os.path.join(os.path.dirname(EDL_OUT), "CLIPS.csv")
+    with open(clips_out, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(clip_rows[0].keys()))
+        w.writeheader()
+        w.writerows(clip_rows)
 
     # --- ASSEMBLY.md summary ---
     def fmt(t):

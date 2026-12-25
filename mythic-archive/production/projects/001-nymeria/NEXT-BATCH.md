@@ -214,7 +214,20 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   spans two speakers matched by shortened anchor; no misassignments,
   no EDL changes needed. Still to do: check character lines run
   together in nym-1, sira, garin audio, then generate the HyperFrames
-  composition from EDL.csv. NOTE: pre-existing Drive
+  composition from EDL.csv.
+  Assembly E03 done 25 Dec 2026: HyperFrames composition generated at
+  project root (index.html + assets/gsap.min.js) by new
+  tools/make_film.py from EDL.csv + CLIPS.csv (CLIPS.csv now emitted
+  by make_edl.py: 160 clips with exact starts). 1920x1080, 27:27:
+  471 image clips with alternating Ken Burns push/pull, title card
+  over the silent cti segment (46.08-71.08), black head/tail fades,
+  160 narration clips. `hyperframes lint`: 0 errors (474 style
+  warnings: nested-structure sub-composition suggestion + file size).
+  `hyperframes check`: structure loads clean; the 160 audio errors
+  are only "ffprobe not found" in the sandbox (no ffmpeg there and
+  the proxy blocks binary downloads) — render on a machine with
+  ffmpeg: `npx hyperframes render --output final.mp4` from this
+  folder. Preview: `npx hyperframes preview . --port 3002`. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.
