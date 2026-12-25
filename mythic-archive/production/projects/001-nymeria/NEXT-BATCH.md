@@ -238,7 +238,16 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   compressed c11-24 (0.20x @16:41), c04-20/21 (@6:00), c15-12,
   c16-17, c17-05, c01-19..22 cluster. No retiming applied yet —
   owner to judge at preview timestamps, then adjust shot weights /
-  boundaries in make_edl.py and re-run EDL + film. NOTE: pre-existing Drive
+  boundaries in make_edl.py and re-run EDL + film.
+  Assembly E05 done 25 Dec 2026: outlier frames reviewed visually
+  (c01-18 pier/sandals holds 9.33 s well; ctr-06 butterfly grin wants
+  its long dread hold; c11-05 fine; c11-24 one of 33 sub-1.5 s beats).
+  Verdict: outliers were storyboard-estimate errors, not sync errors
+  — NO retiming applied or needed (details in QA-REPORT.md). Final
+  render hand-off written to RENDER.md (needs Chrome + ffmpeg on
+  owner machine; sandbox has neither and proxy blocks downloads).
+  Remaining optional owner items: listen-through in preview,
+  thumbnail A/B/C choice, edit-phase picture flags (c17-44, c16-37). NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.

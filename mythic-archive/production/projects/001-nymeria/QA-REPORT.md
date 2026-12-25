@@ -102,3 +102,23 @@ Extreme ratios are mostly single-shot clips (the shot inherits the whole clip wi
 | c11-26 | 8.28 | 8.8 | a11-09-ch11-narr.mp3 |
 | c12-09 | 7.41 | 8.8 | a12-03-ch12-narr.mp3 |
 | c11-21 | 7.21 | 8.8 | a11-07-ch11-narr.mp3 |
+
+## Frame review of the four extreme outliers (25 Dec 2026)
+
+Duration distribution for context: 471 shots, min 0.50 s, median 3.21 s,
+p95 6.30 s, max 9.33 s; 33 shots under 1.5 s, 12 over 7 s. The outliers
+sit inside the film's existing rhythm.
+
+- c01-18 (9.33 s hold, @2:10): sandals ranked along a pier toward a
+  black ship — strong leading lines, holds beautifully with the slow
+  push-in. Accept.
+- ctr-06 (8.91 s, @0:18): grinning man amid butterflies, trailer
+  horror beat. A long dread hold is correct. Accept.
+- c11-05 (6.75 s, @15:27): warm fruit-basket two-shot on a beach.
+  Holds well. Accept.
+- c11-24 (1.18 s, @16:41): Nymeria and a child with a butterfly at
+  sunset. Brief, but one of 33 sub-1.5 s beats; sync to its line is
+  exact. Accept as a tender flash-beat.
+
+No retiming applied: these were storyboard-estimate errors, not sync
+errors — every shot still lands on its own cue.
