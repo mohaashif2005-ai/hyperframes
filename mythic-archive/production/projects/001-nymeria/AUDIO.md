@@ -151,3 +151,28 @@ Drive IDs: a06-01 1HUa1wOTSzSV8ZwmM_3xldTkWcZ8HyALJ · a06-02
 1tgy73xRPOsLZSzDNGKPhFkW4xEf3JWhv · a06-09
 1yI3AUCnhN4vsanVIZYBntuk1VJY2nNAB · a06-10
 1odYMxqAiT8ZRB9oYi95RGspX-IhXqYZk
+
+## A07 — Chapter 7: Under the cage (25 Dec 2026)
+
+All narration; the two SCRIPT.md "[no narration]" beats are edit
+gaps between clips a07-02/a07-03 and a07-04/a07-05.
+
+- a07-01-ch07-narr.mp3 — narrator — "They covered the lamps..." through Mother's hand left over Sira's mouth.
+- a07-02-ch07-narr.mp3 — narrator — "The city was under water..." through nobody looked down.
+- a07-03-ch07-narr.mp3 — narrator — "There was somebody standing on a roof..." through moss on one shoulder.
+- a07-04-ch07-narr.mp3 — narrator — "Then he turned his head."
+- a07-05-ch07-narr.mp3 — narrator — "There were hundreds of them..." through "All they could do was reach."
+- a07-06-ch07-narr.mp3 — narrator — "The barge went under the last bridge..." through the cage close enough to touch.
+- a07-07-ch07-narr.mp3 — narrator — "She reached up and laid her hand flat against the bars..." through he was behind them.
+- a07-08-ch07-narr.mp3 — narrator — "In the morning they came out into sunlight, and into the dead..." through looking at shields.
+- a07-09-ch07-narr.mp3 — narrator — "She found it a little after noon..." through "She knew the knife."
+
+Drive IDs: a07-01 1kacbyS6ux12fCzw3AQiZ2B8k6IH9J63w · a07-02
+1wxNVkwdZMTBXHy1s3qrXj6hKEWLzo9L5 · a07-03
+1fnTrpoCQTvyygyOX3QNlVTNGHm6PSRX- · a07-04
+12lYbNpTqgmDW7zbkZLmRAwu1uEG-WWQx · a07-05
+1xefQB7f5GcFL9tzMplo_A4DDB5npI9IF · a07-06
+1LJuzhsb8SFKHlciPGKDqoaOHplsS4wJH · a07-07
+17FHuO2uaXsVFPVdF8b6QNg_UxN509KkO · a07-08
+1bwOgAHh_3rYn4Aru9Ceg8I4Tpz015HpR · a07-09
+18e_QfqI8-K3svuEQSxFu9uNXcp5udcDJ
