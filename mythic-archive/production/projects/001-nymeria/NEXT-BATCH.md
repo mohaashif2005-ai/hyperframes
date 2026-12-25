@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–15 complete, chapter 16 shots 01–22 (428
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 62 to go.
+- Made so far: chapters 1–15 complete, chapter 16 shots 01–32 (438
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 52 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -68,17 +68,25 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   Minor flags: c16-14 shell glimpsed slightly early; c16-17 adult Sira
   face visible in medium profile (not close-up); c16-20 men carry
   swords, the half-turn reads weakly at wide distance.
-- Next batch is **46**: c16-23..32 (no crack you could put a knife in;
-  calling up by name; knew my name, heard your mother; asking how many
-  lamps; dug until hands bled — non-graphic hands/stone; sun went down,
-  they stopped at once; something else said my name; thousands at the
-  river mouth; got back in the boat, told everyone it was empty; Sira
-  couldn't speak). c16-23..29 stay in Yeen flashback (stone surface,
-  tiny backs, digging at dusk — never picture anyone under the stone);
-  c16-30..32 back to present night boat, aged ref + adult Sira from
-  behind/side. Timing check done: c16-29 is 3.7 s in SHOTS/STORYBOARD
-  (the old under-1.5 s list is stale for it); c16-32 is a deliberate
-  1.6 s reaction hold.
+- Batch 46 done (25 Dec 2026): c16-23..32. Yeen flashback (knife/stone,
+  listening backs, young-ref reaction c16-25, lamps, digging trench,
+  sunset stop, night freeze) + river-mouth thousands + present boat
+  return c16-32. One upload (c16-26) needed a single retry after a
+  schema hiccup; all 10 in Drive once each. Strongest: c16-25, 27, 29,
+  30, 32. Flags: c16-23 shows a gold ring + visible slab seam; c16-26
+  towers read modern-blocky; c16-31 queen small in boat with
+  Egyptian-temple-like ruins across the river (redo candidate).
+- Next batch is **47**: c16-33..39 + c17-01..03 (chapter 16 closes:
+  "You all think I burned the ships to stop you going back" / "You'd
+  never have gone back. You didn't know." / crying, didn't notice —
+  "I knew." / every night for three years, one hand on the rope /
+  going to turn the whole fleet round / "I'd have taken every one of
+  you into that place, just to make it stop" / "I burned them because
+  of me."; then ch.17 opens: sat there until nearly light; Sira
+  thinking of all she'd saved up to say for 27 years; found she didn't
+  have any of them left, so she got up). Present = aged ref, adult
+  Sira behind/side medium only; c16-36 rope = aged hands detail;
+  c16-37 may be a brief fleet-turning flashback wide (text-only).
 
 ## Batch 23 (done 24 Dec 2026)
 
