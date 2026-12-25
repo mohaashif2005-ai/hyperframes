@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–15 complete, chapter 16 shots 01–32 (438
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 52 to go.
+- Made so far: chapters 1–16 complete, chapter 17 shots 01–03 (448
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 42 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -76,17 +76,23 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   30, 32. Flags: c16-23 shows a gold ring + visible slab seam; c16-26
   towers read modern-blocky; c16-31 queen small in boat with
   Egyptian-temple-like ruins across the river (redo candidate).
-- Next batch is **47**: c16-33..39 + c17-01..03 (chapter 16 closes:
-  "You all think I burned the ships to stop you going back" / "You'd
-  never have gone back. You didn't know." / crying, didn't notice —
-  "I knew." / every night for three years, one hand on the rope /
-  going to turn the whole fleet round / "I'd have taken every one of
-  you into that place, just to make it stop" / "I burned them because
-  of me."; then ch.17 opens: sat there until nearly light; Sira
-  thinking of all she'd saved up to say for 27 years; found she didn't
-  have any of them left, so she got up). Present = aged ref, adult
-  Sira behind/side medium only; c16-36 rope = aged hands detail;
-  c16-37 may be a brief fleet-turning flashback wide (text-only).
+- Batch 47 done (25 Dec 2026): c16-33..39 + c17-01..03, chapter 16
+  complete. Confession two-shots (aged ref), rope-hands detail, fleet
+  flashback wide, dawn boat wides. Strongest: c16-36, 38, 39, c17-03.
+  Flags: c16-35 tears faint + oversized foreground lantern; c16-37
+  fleet drifts to tall-ships/galleons; c17-02 Sira hair tied back and
+  aged foreground larger than intended. One upload (c16-35) needed a
+  retry after a malformed parents field; all 10 in Drive once each.
+- Next batch is **48**: c17-04..13 (took down the lamp, lit it, hung
+  it over the side; "What are you doing?" "Count them."; old woman
+  looked out at the dark water; took a while — "One."; somebody else
+  woke, saw the light, lit theirs; and somebody after that — Nymeria
+  died soon after, had one son; anywhere else he'd have had the
+  throne; she gave it to her eldest daughter, as on the river; in
+  Dorne ever since; princes tried to ban the old language). Dawn
+  present boat for 04..09 (aged ref; adult Sira back/side), then
+  text-only symbolic wides for 10..13 (empty seat, daughter at the
+  tiller/seat, Dorne hall, decree scrolls) — keep faces distant.
 
 ## Batch 23 (done 24 Dec 2026)
 
