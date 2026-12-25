@@ -9,8 +9,9 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–14 complete, chapter 15 shots 01–19 (399
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 91 to go.
+- Made so far: chapters 1–14 complete, chapter 15 shots 01–19 + 21–26 and
+  chapter 16 shots 01–03 (408 storyboard shots uploaded; c15-20 pending
+  remake), trailer (ctr) 01–10, title (cti) 01–03. 82 to go incl. remake.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -52,13 +53,19 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   aftermath (non-graphic), c15-13 four daughters, c15-16 burnt harbour,
   c15-17 Yorick kneels, c15-19 calm queen/dagger. Minor flag: c15-10
   golden chain links rendered monumental-scale in snow.
-- Next batch is **43**: c15-20..26 finish chapter 15 (invasions thrown
-  out; married twice more, let neither give an order; songs gave her a
-  sword, she never carried one; leaves coastal feasts early; window
-  facing south to sea; guards notice lips moving; as if counting),
-  then chapter 16 "What she saw at Yeen" c16-01..03 (some never forgave
-  her; morning after fire, black timbers pulled from sand; scraped to
-  clean wood). Aged Nymeria ref as before.
+- Batch 43 done except c15-20 (25 Dec 2026): c15-21..26 + c16-01..03
+  uploaded. c15-20 invasion shot BLOCKED by moderation, retry hit the
+  10-try turn limit — remake first in batch 44 with peaceful phrasing
+  (boats turning away, no fighting). Strongest: c15-22 untouched sword,
+  c15-24 south window, c15-26 counting hand, c16-02/03 salvaged timbers.
+- Next batch is **44**: remake c15-20, then c16-04..12 (built little
+  boats, lived on muddy river; called themselves the orphans; Sira's boat
+  scorched one side, half a mermaid on tiller; she was thirty-nine when
+  somebody knocked; middle of night; old woman in grey cloak alone;
+  asked to come aboard; sat, palm on wood, didn't take it away).
+  CAUTION: adult Sira (39) from c16-08 — text-only dark-curly woman in
+  blue-grey wool, from behind/side, no face close-ups; very old Nymeria
+  aged ref + silver hair.
 
 ## Batch 23 (done 24 Dec 2026)
 
