@@ -306,3 +306,30 @@ Drive IDs: a12-01 1-jDQlqu05A_BXKhZKLak6GJuA9F-eDIM · a12-02
 1UFeXfSEF6uLfdBF7Tnq--51Gx-681flk · a12-09
 1XraO4V7_fs_XFLcDHwHXzFdCMJ9a-bVy · a12-10
 1Zy7mSGwQs8l-sunIHoRbqQHPkavTueUD
+
+## A13 — Chapter 13: The last crossing (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" beat after Nymeria's lie is an edit
+gap between a13-08 and a13-09.
+
+- a13-01-ch13-narr.mp3 — narrator — "The boats were rotten now..." through the wall.
+- a13-02-ch13-narr.mp3 — narrator — "The wind split them..." through held out their wrists.
+- a13-03-ch13-narr.mp3 — narrator — "They just couldn't do it any more..." through somebody should.
+- a13-04-ch13-narr.mp3 — narrator — "On the barge they'd stopped bailing..." through white in her hair.
+- a13-05-ch13-nymeria.mp3 — Nymeria — "How many?"
+- a13-06-ch13-sira.mp3 — Sira — "Nineteen."
+- a13-07-ch13-narr.mp3 — narrator — "It was a long time before Nymeria said anything."
+- a13-08-ch13-nymeria.mp3 — Nymeria — "Tell them forty."
+- a13-09-ch13-narr.mp3 — narrator — "It was the first lie that Sira ever told for her..." through somebody shouted.
+- a13-10-ch13-narr.mp3 — narrator — "There was a line on the horizon..." through "It was sweet."
+
+Drive IDs: a13-01 1u34WBQM32NyJM1RanAIPj5TRiGX6YI0t · a13-02
+1UIOMe2LTUlNpPfQZUcbwzYpr137LtNTT · a13-03
+16cMuvZ7HucbnyYGC2vxBxd8bpHXbYMGV · a13-04
+1v7irdrwDFIUFQH4_0F5bTD_0xd3cNbbZ · a13-05
+1QOwoqnyPjgw_aNljKQWBZQhFHYoFf8Tw · a13-06
+1wA-1vTt-REmOMXCD5jpsXJq7atJ7a_9p · a13-07
+1u7mkkFcfCohpBuEWPjIyIz7UUodAuwX4 · a13-08
+1dLLf7-aC7cItJYR_XqSYgZjuWc2_toxB · a13-09
+1vaJ0QRfpvVAfpwzhOaoWxytpgUIgTbNA · a13-10
+18OX5MSnu-XKSL9xBde5C12CNRpoOBvoQ
