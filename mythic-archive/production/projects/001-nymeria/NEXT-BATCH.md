@@ -198,8 +198,10 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   10 clips), A10 (chapter 10 complete, 10 clips), A11 (chapter 11
   complete, 10 clips), A12 (chapter 12 complete, 10 clips), A13
   (chapter 13 complete, 10 clips), A14 (chapter 14 complete, 10
-  clips); 130 clips uploaded to Drive Film 001 folder; map in
-  AUDIO.md. Still to do: record all remaining dialogue/
+  clips), A15 (chapter 15, 9 of 10 — Yorick/Boneway clip blocked,
+  retry split in A16); 139 clips uploaded to Drive Film 001
+  folder; map in AUDIO.md. Still to do: record all remaining
+  dialogue/
   narration lines chapter by chapter; check character lines run
   together in nym-1, sira, garin audio. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7

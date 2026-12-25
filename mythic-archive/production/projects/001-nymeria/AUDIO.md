@@ -360,3 +360,31 @@ Drive IDs: a14-01 1Rxg49B3WuLjgLB6tIEJJfXi8GLGItQo5 · a14-02
 1f7HXAHurzn1B_J0b1ciaoHLJ3vrMLjy8 · a14-09
 1W1UVRWFtbJdxC7aAQJaLhjYCtls16I7b · a14-10
 1xzJEe5OJMvXXacm324du-uSFw0b3DSge
+
+## A15 — Chapter 15: Six kings in golden chains (25 Dec 2026)
+
+9 of 10 clips uploaded. PENDING a15-05-ch15-narr.mp3 — "The last
+enemy was the worst. Yorick Yronwood was called the Bloodroyal...
+he killed her husband with his own hands." BLOCKED by moderation
+in A15; retry split (last-enemy lead / Boneway sentence separate)
+at the start of A16.
+
+- a15-01-ch15-narr.mp3 — narrator — "You'd think that would be the end..." through six kings.
+- a15-02-ch15-narr.mp3 — narrator — "One was blind. One was mad..." through sword didn't come.
+- a15-03-ch15-narr.mp3 — narrator — "She had something made for them instead..." through gold.
+- a15-04-ch15-narr.mp3 — narrator — "She put them on every king she beat..." through "But you do."
+- a15-06-ch15-narr.mp3 — narrator — "So there she was..." through she'd seen to that.
+- a15-07-ch15-narr.mp3 — narrator — "Two years later, Yorick Yronwood..." through had won it.
+- a15-08-ch15-narr.mp3 — narrator — "She ruled for twenty-seven years..." through give an order.
+- a15-09-ch15-narr.mp3 — narrator — "The songs gave her a sword..." through moving her lips.
+- a15-10-ch15-narr.mp3 — narrator — "It was as if she was counting."
+
+Drive IDs: a15-01 1vrCI_LuH5cKaoDwBBXZAzJ5trmQiP26F · a15-02
+10YnICrHeRuyhUNqbxwwnwK51gA20FAlx · a15-03
+18vQeeYHQw1G9QmtqSE_CqeeQOfS7R2Pc · a15-04
+1zhJZMsM_GAEpJWQ2_mQgAzKmhmPPS_Jd · a15-06
+1eAOwOVqdSdMMlIxco5NxHUl1BGFGXVsY · a15-07
+1RcYv1WhE-sK2x0r3iAREa9rt3mIJmb9p · a15-08
+1MHR44LFGJdUQpzt4qkKpmqhXVTxxujXJ · a15-09
+1H72K31wWiarkrsWJHxhit_Z82XNhZFzU · a15-10
+1YIdxR1MLkGb9x3Bj0cbJaLuR8Oqe91Fw
