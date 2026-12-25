@@ -225,3 +225,30 @@ Drive IDs: a09-01 1wV_pUcc_niv9t4K0YFvE7AsOeslUNH1p · a09-02
 1A8mG1nSWtbDQnu1x2fIK6yjqk7O8bpl1 · a09-09
 1FiPkZymXxQD43lGkCctSAVk4NXBGOdnf · a09-10
 1Tc8S8gmieSd7JfFROnvUFzK0I1zw7Qo4
+
+## A10 — Chapter 10: The city with the lights on (25 Dec 2026)
+
+The SCRIPT.md "[no narration]" beat after the missing boat is an
+edit gap between a10-06 and a10-07.
+
+- a10-01-ch10-narr.mp3 — narrator — "On the south edge of the world..." through too tired to ask why.
+- a10-02-ch10-narr.mp3 — narrator — "But it was too small for all of them..." through Sira would follow in a month.
+- a10-03-ch10-mother.mp3 — Mother — "I'll hang a lamp out..." through look for ours.
+- a10-04-ch10-narr.mp3 — narrator — "So Sira waited..." through no mark of a chisel.
+- a10-05-ch10-narr.mp3 — narrator — "The next week, they said that the jungle stopped at the walls..." through the line.
+- a10-06-ch10-narr.mp3 — narrator — "They said the babies had stopped crying..." through no boat.
+- a10-07-ch10-narr.mp3 — narrator — "Nymeria went up herself..." through lamps lit in every window.
+- a10-08-ch10-narr.mp3 — narrator — "And there was nobody there..." through wouldn't let anyone go and look.
+- a10-09-ch10-narr.mp3 — narrator — "And the four men who had rowed her..." through Sira counted.
+- a10-10-ch10-narr.mp3 — narrator — "A hundred and forty..." through looking for one more.
+
+Drive IDs: a10-01 1fW_p6Vp5tfIKGMnGGYJmwbSApNpYiuc- · a10-02
+1d9UFI8GFtaMiDziXMyiB6jcVORi-qD-2 · a10-03
+1fnCxGOeqJuZjb7x-a6ArXC-LjHNaJ9uZ · a10-04
+1ceGzCedpUrtYLMUTr9NPHdUxij7jajQl · a10-05
+1rzjdOC5EwOABqL8HTyaAIEwrSipp5iwA · a10-06
+1x6S0qLWwt_8Cm7MLCVtLN_p3uL0IhUiv · a10-07
+1xGdZLnIT-Lh3rIbZt-Y1ONelDk_DMJuH · a10-08
+1KGrj7g9__EPw0dUfNX4P17JB5a990xii · a10-09
+1L4C9mEzLuHs7FNfRhN7XEej5_sUVztQV · a10-10
+1SusUsbgjZ35D7lEVoSsoOBY31JO7KASH
