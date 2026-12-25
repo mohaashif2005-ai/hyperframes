@@ -9,9 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–14 complete, chapter 15 shots 01–19 + 21–26 and
-  chapter 16 shots 01–03 (408 storyboard shots uploaded; c15-20 pending
-  remake), trailer (ctr) 01–10, title (cti) 01–03. 82 to go incl. remake.
+- Made so far: chapters 1–15 complete, chapter 16 shots 01–12 (418
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 72 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -58,14 +57,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   10-try turn limit — remake first in batch 44 with peaceful phrasing
   (boats turning away, no fighting). Strongest: c15-22 untouched sword,
   c15-24 south window, c15-26 counting hand, c16-02/03 salvaged timbers.
-- Next batch is **44**: remake c15-20, then c16-04..12 (built little
-  boats, lived on muddy river; called themselves the orphans; Sira's boat
-  scorched one side, half a mermaid on tiller; she was thirty-nine when
-  somebody knocked; middle of night; old woman in grey cloak alone;
-  asked to come aboard; sat, palm on wood, didn't take it away).
-  CAUTION: adult Sira (39) from c16-08 — text-only dark-curly woman in
-  blue-grey wool, from behind/side, no face close-ups; very old Nymeria
-  aged ref + silver hair.
+- Batch 44 done (25 Dec 2026): c15-20 remake + c16-04..12, chapter 15
+  complete. Strongest: c15-20 peaceful beach, c16-04 orphan boat
+  settlement, c16-10 lone old woman, c16-12 palm on deck. Minor flag:
+  c16-07 mermaid reads near-complete (half-scorched interpretation).
+- Next batch is **45**: c16-13..22 (hadn't been on a boat in 27 years;
+  took something from pocket — a shell turned over and over; "You asked
+  me a question once. I didn't answer it." / "You said there was nobody
+  there." "I said that."; flashback begins: lamps lit, food warm, called
+  out an hour, turned to go when they answered, under the stone, no
+  door). Present = aged ref; flashback Yeen = younger dark-haired
+  Nymeria text-only; adult Sira over-shoulder/medium only.
 
 ## Batch 23 (done 24 Dec 2026)
 
