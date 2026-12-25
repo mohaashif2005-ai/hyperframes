@@ -9,14 +9,16 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–11 complete, chapter 12 shots 01–02 (300 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 190 to go.
-- Batch 33 PARTIAL (25 Dec 2026): c12-03..12 generated, sharpened, packed
-  (drive-upload/batch-33/, review/batch-33.jpg). Uploaded to Drive: c12-03,
-  04, 06, 07, 09. PENDING RETRY (rate-limited, not sent): c12-05, c12-08,
-  c12-10, c12-11, c12-12 — upload those 5 to Images folder on next turn,
-  then mark batch 33 complete. Minor flags: c11-22 stray horses in
-  background; c12-08 foreground grain jars lie on their sides.
+- Made so far: chapters 1–11 complete, chapter 12 shots 01–12 (310 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 180 to go.
+- Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
+  rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
+  the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
+  stray horses; c12-08 grain jars on their sides.
+- Next batch is **34**: c12-13..22 (fountains might be running, dragons
+  might have gone; women packing; Nymeria stands before them, warns of
+  slavers; "You said that about Garin." / "Yes. I did."; same hall, same
+  silence; she helped them load the boats). Refs: nymeria for c12-15..19,21,22.
 
 ## Batch 23 (done 24 Dec 2026)
 
