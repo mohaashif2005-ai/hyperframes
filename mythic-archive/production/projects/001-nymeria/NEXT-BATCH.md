@@ -9,13 +9,12 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–9 complete, chapter 10 shots 01–12 (251 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 239 to go.
-- Next batch is **28**: c10-13..22 (chisel-less blocks, jungle stops at the
-  walls, things in the trees, babies stopped crying, no boat, Nymeria goes
-  up herself, warm pot, lit lamps, nobody there). Rebuilt SHOTS timings are
-  all >=1.6 s so far (c10-10 is 7.4 s) — still check c10-28/29 durations
-  before their batch. New ref/barge.jpg is clean (open water, no ruins).
+- Made so far: chapters 1–9 complete, chapter 10 shots 01–22 (261 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 229 to go.
+- Next batch is **29**: c10-23..32 — finish chapter 10 (loom, hundreds of lit
+  lamps, nobody there, "a city so evil that even the jungle would not
+  enter", Nymeria calls everyone back and forbids looking). Check c10-28/29
+  durations in SHOTS.txt while reading cues.
 
 ## Batch 23 (done 24 Dec 2026)
 
