@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–16 complete, chapter 17 shots 01–13 (458
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 32 to go.
+- Made so far: chapters 1–16 complete, chapter 17 shots 01–23 (468
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 22 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -91,17 +91,23 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   invisible; c17-10/11 halls read gothic/church-like; c17-12 palms +
   North-African town drift. A duplicate upload call for c17-04 was
   auto-blocked by the still-running guard — one copy in Drive.
-- Next batch is **49**: c17-14..23 (orphans speaking quietly on
-  boats at night for a thousand years; empire with 300 dragons blew
-  itself apart; nothing left but smoke — c17-16 is 4.2 s, old
-  under-1.5 list stale; a thousand years after the fire, an ugly
-  little boat around a bend in the greatest river; the couple who
-  work it are orphans; born on the wrong river, come back to the
-  right one; palace on the bank, pink and green; roof fallen in,
-  purple moss in the fountains; beside the boat the water begins to
-  lift; huge, horned, older than any of this). All text-only wides,
-  faces distant/backs; c17-23 creature = horns/back above waterline
-  only, no full face yet, scale over detail.
+- Batch 49 done (25 Dec 2026): c17-14..23, all text-only wides.
+  Strongest: c17-15 burning empire, c17-18 couple on deck, c17-20/21
+  pink-green palace + ruined fountains, c17-22 water dome. Flags:
+  c17-17 boat is a near-speck at the bend; c17-20 palace has green
+  domes (Mughal drift); c17-23 horns read detached/bull-like on a
+  rocky shell-back (no face shown, as planned).
+- Next batch is **50**: c17-24..33 (it opens one eye, wooden turtle
+  hanging by the tiller — use ref/toy-turtle.jpg for c17-25 smooth
+  turtle detail; "The river hears it"; then the closing meta lines:
+  end screen / so was Yeen / what was under the stone / made-up
+  evidence (shells + lamp count) / Nymeria to Yeen / night on Sira's
+  boat / books list). READ the script tail (end-screen + thumbnail
+  production notes) before generating; these are end-card images —
+  prompt NO readable text, leave negative space for edit overlay;
+  c17-24 creature eye = detail of huge eye at waterline beside the
+  boat, not a full monster face; evidence shots = tabletop shells/
+  lamps and blank blurred book pages.
 
 ## Batch 23 (done 24 Dec 2026)
 
