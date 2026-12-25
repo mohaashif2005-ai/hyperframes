@@ -202,8 +202,13 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   fragments in A17/A18), A16 (chapter 16 complete, 8 clips), A17
   (chapter 17 complete, 8 clips), A18 (Boneway micro-split complete;
   final audit clean: 160 clips, trailer + chapters 1-17 all recorded).
-  Still to do: check character lines run together in nym-1, sira,
-  garin audio. NOTE: pre-existing Drive
+  Assembly E01 done 25 Dec 2026: `tools/make_edl.py` built EDL.csv +
+  ASSEMBLY.md — audio-led runtime 27:27 (468 film shots + 3 title,
+  19 post-film note shots c17-27..45 excluded), 0 unmatched clip
+  anchors, 18 estimated cues to spot-check. Still to do: download
+  the 203 Drive-only images, check character lines run together in
+  nym-1, sira, garin audio, then generate the HyperFrames composition
+  from EDL.csv. NOTE: pre-existing Drive
   folder "Audio - Narration voice-01" holds tw-hook + tw-ch1..7
   (bulk-uploaded 25 Dec, contents unverified).
 - Recheck YouTube disclosure policy; no 4K tested yet.
