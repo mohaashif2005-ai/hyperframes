@@ -9,16 +9,21 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–11 complete, chapter 12 shots 01–12 (310 storyboard
-  shots), trailer (ctr) 01–10, title (cti) 01–03. 180 to go.
+- Made so far: chapters 1–11 complete, chapter 12 shots 01–22 (320 storyboard
+  shots), trailer (ctr) 01–10, title (cti) 01–03. 170 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
   stray horses; c12-08 grain jars on their sides.
-- Next batch is **34**: c12-13..22 (fountains might be running, dragons
-  might have gone; women packing; Nymeria stands before them, warns of
-  slavers; "You said that about Garin." / "Yes. I did."; same hall, same
-  silence; she helped them load the boats). Refs: nymeria for c12-15..19,21,22.
+- Batch 34 done (25 Dec 2026): c12-13..22 uploaded in two halves (no rate
+  limit). Strongest: c12-19 bowed admission, c12-20 silent hall, c12-21
+  alone among boats/cairns, c12-22 loading boats. Note: the old man in
+  c12-17 differs slightly from c12-18's speaker.
+- Next batch is **35**: c12-23..31 finish chapter 12 (9 shots: three
+  peoples on the beach, staying on the rock, following the voice, going
+  with Nymeria; Sira's foot in the wrong boat; hand held out, waiting
+  [no narration]; Druselka found the river; dark red sails). Refs:
+  nymeria+sira for c12-26..29.
 
 ## Batch 23 (done 24 Dec 2026)
 
