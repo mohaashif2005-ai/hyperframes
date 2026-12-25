@@ -262,8 +262,14 @@ Drive-only, so REGISTER.csv remains the authority for all 490.
   All eight packed to `images/` WebPs (490 total, all >=2000 px),
   uploaded to Drive Images, old masters trashed, REGISTER.csv updated
   with the new IDs. Acceptable without remake: c16-07, c16-14, c16-17,
-  c16-20, c17-02, c17-11, c17-17, c17-23. c17-12 remains historically
-  flagged and was not reviewed in this pass. Post-film pseudo-shots
+  c16-20, c17-02, c17-11, c17-17, c17-23.
+  Batch 55 done 25 Dec 2026: c17-12 reviewed and remade (palms +
+  North-African fortress-town drift). Replacement is an arid Dorne
+  river valley — olive groves, cypress, humble barges loading
+  amphorae, low pink-sandstone village, no palms/fortress — packed to
+  `images/`, uploaded to Drive Images, old batch-48 master trashed,
+  REGISTER.csv updated. Edit-phase picture-flag review is now fully
+  closed. Post-film pseudo-shots
   c17-27..c17-45 stay excluded (POSTFILM_EXCLUDED) and were not remade.
 - Recheck YouTube disclosure policy; no 4K tested yet.
 
