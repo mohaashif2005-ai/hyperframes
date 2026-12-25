@@ -15,7 +15,10 @@ def main():
     nh = round(h * TARGET / w)
     im = im.resize((TARGET, nh), Image.LANCZOS)
     im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
-    im.save(dst)
+    if dst.lower().endswith(('.tmp', '.png')):
+        im.save(dst, format='PNG')
+    else:
+        im.save(dst)
     print(f'{src}: {w}x{h} -> {TARGET}x{nh}')
 
 if __name__ == '__main__':

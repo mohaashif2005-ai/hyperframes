@@ -9,24 +9,24 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–7 complete, chapter 8 shots 01–16, trailer (ctr)
-  01–10, title (cti) 01–03. About 268 shots still to make.
-- Next batch is **23**: c08-17 first, then c08-18 to c08-26.
+- Made so far: chapters 1–8 complete (213 storyboard shots), trailer (ctr)
+  01–10, title (cti) 01–03. About 277 shots still to make.
+- Next batch is **24**: chapter 9 "Thirty", c09-01 onwards (pirate islands;
+  she counts sails; the offer of the empty island).
 
-## Batch 23 plan
+## Batch 23 (done 24 Dec 2026)
 
-1. **c08-17** — the tired faces on deck as the sails shrink. The first try
-   (held back from batch 22) had a boy holding Sira's toy turtle and buttons
-   on a woman's tunic. Regenerate fresh: refugees on the green barge deck,
-   watching distant sails get smaller; only Sira may hold the toy turtle;
-   hand-woven wool clothes, no buttons, no lapels, no modern clothes.
-2. **c08-18 .. c08-26** — the sails stop shrinking; red-sailed slavers appear
-   (dark red sails, following since the river, empty holds); "Slavers.";
-   they take every boat that had turned back (c08-22 cue: "They took every
-   boat that had turned back" — timer fixed so c08-21 gets 1.7 s); Nymeria
-   points at the empty horizon; evening on the barge roof, Sira counts:
-   "Two hundred and eleven." (c08-25); red sails already starting to turn
-   (c08-26).
+c08-17 to c08-26 made, sharpened to 2720px, packed, uploaded to Drive
+"Images". Chapter 8 complete. Strongest: c08-25 (Nymeria and Sira on the
+barge roof, 211 lamps), c08-24 (pointing at the empty horizon). Backup
+pushed to GitHub the same day (standing rule).
+
+## Batch 24 plan
+
+Chapter 9 "Thirty" (c09-01 ..): a week drinking rainwater, the pirate
+islands, the pirate king, the offer of an empty island. Read the chapter
+in SCRIPT.md, check its SHOTS.txt timings first (nothing flagged there),
+then make c09-01 to c09-10.
 
 ## Standing picture rules
 

@@ -213,3 +213,5 @@ __pycache__/
 # reference/image binaries live in the private backup + Drive (see BACKUP.md).
 mythic-archive/ref/
 mythic-archive/production/projects/001-nymeria/images/
+
+mythic-archive/drive-upload/

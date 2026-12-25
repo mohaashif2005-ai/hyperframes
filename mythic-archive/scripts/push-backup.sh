@@ -7,6 +7,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 git add -A
+git add ../.gitignore 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "nothing to push"
   exit 0
