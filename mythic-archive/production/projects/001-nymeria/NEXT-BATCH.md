@@ -9,10 +9,12 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–8 complete (213 storyboard shots), trailer (ctr)
-  01–10, title (cti) 01–03. About 277 shots still to make.
-- Next batch is **24**: chapter 9 "Thirty", c09-01 onwards (pirate islands;
-  she counts sails; the offer of the empty island).
+- Made so far: chapters 1–8 complete, chapter 9 shots 01–06, 08–10 (222
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 268 to go.
+- Next batch is **25**: remake c09-07 first (filter declined it in batch 24 —
+  rephrase: families embracing in relief on deck, girl standing still holding
+  her toy turtle at her side, no dancing children close-up), then c09-11 to
+  c09-19 (the thirty shells; use ref/pirate-king.jpg for the king).
 
 ## Batch 23 (done 24 Dec 2026)
 
