@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–15 complete, chapter 16 shots 01–12 (418
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 72 to go.
+- Made so far: chapters 1–15 complete, chapter 16 shots 01–22 (428
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 62 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -61,13 +61,24 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   complete. Strongest: c15-20 peaceful beach, c16-04 orphan boat
   settlement, c16-10 lone old woman, c16-12 palm on deck. Minor flag:
   c16-07 mermaid reads near-complete (half-scorched interpretation).
-- Next batch is **45**: c16-13..22 (hadn't been on a boat in 27 years;
-  took something from pocket — a shell turned over and over; "You asked
-  me a question once. I didn't answer it." / "You said there was nobody
-  there." "I said that."; flashback begins: lamps lit, food warm, called
-  out an hour, turned to go when they answered, under the stone, no
-  door). Present = aged ref; flashback Yeen = younger dark-haired
-  Nymeria text-only; adult Sira over-shoulder/medium only.
+- Batch 45 done (25 Dec 2026): c16-13..22. Present boat night (aged
+  ref) then Yeen flashback (younger braided Nymeria text-only, backs/
+  wide only). Strongest: c16-13 palm-on-deck, c16-15 shell hands,
+  c16-16 two-shot, c16-18 lamps/food doorway, c16-22 no-door wide.
+  Minor flags: c16-14 shell glimpsed slightly early; c16-17 adult Sira
+  face visible in medium profile (not close-up); c16-20 men carry
+  swords, the half-turn reads weakly at wide distance.
+- Next batch is **46**: c16-23..32 (no crack you could put a knife in;
+  calling up by name; knew my name, heard your mother; asking how many
+  lamps; dug until hands bled — non-graphic hands/stone; sun went down,
+  they stopped at once; something else said my name; thousands at the
+  river mouth; got back in the boat, told everyone it was empty; Sira
+  couldn't speak). c16-23..29 stay in Yeen flashback (stone surface,
+  tiny backs, digging at dusk — never picture anyone under the stone);
+  c16-30..32 back to present night boat, aged ref + adult Sira from
+  behind/side. Timing check done: c16-29 is 3.7 s in SHOTS/STORYBOARD
+  (the old under-1.5 s list is stale for it); c16-32 is a deliberate
+  1.6 s reaction hold.
 
 ## Batch 23 (done 24 Dec 2026)
 
