@@ -388,3 +388,33 @@ Drive IDs: a15-01 1vrCI_LuH5cKaoDwBBXZAzJ5trmQiP26F · a15-02
 1MHR44LFGJdUQpzt4qkKpmqhXVTxxujXJ · a15-09
 1H72K31wWiarkrsWJHxhit_Z82XNhZFzU · a15-10
 1YIdxR1MLkGb9x3Bj0cbJaLuR8Oqe91Fw
+
+## A16 — Yorick retry + Chapter 16: What she saw at Yeen (25 Dec 2026)
+
+Yorick retry split: a15-05a uploaded. STILL PENDING a15-05b —
+"In a mountain pass called the Boneway, he killed her husband
+with his own hands." Blocked again in A16 even alone; retry at
+start of A17 as two fragments ("...he killed her husband." /
+"With his own hands."). Chapter 16's four "[no narration]" beats
+fall inside a16-04 (consecutive Nymeria speeches combined to fit
+the 10-clip cap) — insert edit gaps at those sentence boundaries.
+
+- a15-05a-ch15-narr.mp3 — narrator — "The last enemy was the worst..." through eleven years.
+- a16-01-ch16-narr.mp3 — narrator — "There were some who never forgave her..." through turning the shell over.
+- a16-02-ch16-nymeria.mp3 — Nymeria — "You asked me a question once. I didn't answer it."
+- a16-03-ch16-sira.mp3 — Sira — "You said there was nobody there."
+- a16-04-ch16-nymeria.mp3 — Nymeria — "I said that..." through told everyone it was empty.
+- a16-05-ch16-narr.mp3 — narrator — "Sira couldn't speak."
+- a16-06-ch16-nymeria.mp3 — Nymeria — "You all think I burned the ships..." through didn't know.
+- a16-07-ch16-narr.mp3 — narrator — "She was crying now..." through noticed.
+- a16-08-ch16-nymeria.mp3 — Nymeria — "I knew..." through "I burned them because of me."
+
+Drive IDs: a15-05a 1_tVSV-IOoXQS86nLknIWX5EKLy6N9vvI · a16-01
+122PBpaV-6SomXw2VdSRkqZ2FTuImQRek · a16-02
+1Si08g0IiOQ33TpYLMVwK1L1RDb1sTEe0 · a16-03
+1BPjXyqC6TSTEoFC0GD77AGDJqduohRjO · a16-04
+1bLUXG9ZyT85OUQjfUH4AKMgYTqDV7hb- · a16-05
+1Z1_v3f5OtRLJz1N5uEW_93whltez6ZUK · a16-06
+1fn1lDBhb1o0wJEEWxiwhqXUYBeMGmnQE · a16-07
+1DSBIg9TyUQTwJKvXNjZ0_2Tjm7E22EaY · a16-08
+1KbqyAGbBHp5l-LwIfJWeyMfDaf--QJ4B
