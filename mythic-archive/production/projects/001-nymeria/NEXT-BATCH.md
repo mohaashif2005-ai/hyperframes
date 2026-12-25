@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–12 complete, chapter 13 shots 01–20 (349
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 141 to go.
+- Made so far: chapters 1–13 complete, chapter 14 shots 01–09 (359
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 131 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -30,14 +30,19 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 - Batch 37 done (25 Dec 2026): c13-11..20 all uploaded (9 retried after
   rate-limit). Strongest: c13-11/c13-13 aged Nymeria profiles, c13-20 hand
   in muddy sweet water.
-- Next batch is **38**: c13-21 finishes chapter 13 ("She tasted it. It was
-  sweet." — keep to hand/water/side profile, no face close-up), then
-  chapter 14 "She burned the ships" c14-01..09 (army waiting on beach,
-  Dorne's score of kings, Mors Martell walks down alone, patched cloak,
-  singers say love at first sight, he looked past her, thousands of women
-  who outlived dragons/storms/hell, nowhere left to run, he had land and
-  needed an army). New character Mors Martell text-only (sun-browned
-  Dornish lord, patched dark cloak) — keep consistent.
+- Batch 38 done (25 Dec 2026): c13-21 + c14-01..09, chapter 13 complete.
+  Strongest: c14-01 army ranks, c14-02 score-of-kings aerial, c14-08
+  hemmed-in crowd. Saved local ref ref/mors-martell.jpg (from c14-04;
+  also Drive Images 001-c14-04.jpg). Flags: c13-21 Sira's hair rendered
+  light-brown vs her dark curls — redo candidate; Mors varies slightly
+  between c14-04/05/06.
+- Next batch is **39**: c14-10..19 (she had an army, needed land; married
+  on the sand; dancing that evening, she gave the order; galleys, ferries,
+  fishing boats burn [no narration]; painted barges burn green/blue;
+  "live and die" speech; half cheered, half watching smoke — wood from
+  Mother's banks, children born on decks, nobody asked them; Sira pushes
+  through crowd; green barge alight). Keep Sira wide/from-behind; aged
+  Nymeria + Mors text-only/ref consistent.
 
 ## Batch 23 (done 24 Dec 2026)
 
