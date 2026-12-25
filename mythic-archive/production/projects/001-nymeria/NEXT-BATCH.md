@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–13 complete, chapter 14 shots 01–09 (359
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 131 to go.
+- Made so far: chapters 1–13 complete, chapter 14 shots 01–19 (369
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 121 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -36,13 +36,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
   also Drive Images 001-c14-04.jpg). Flags: c13-21 Sira's hair rendered
   light-brown vs her dark curls — redo candidate; Mors varies slightly
   between c14-04/05/06.
-- Next batch is **39**: c14-10..19 (she had an army, needed land; married
-  on the sand; dancing that evening, she gave the order; galleys, ferries,
-  fishing boats burn [no narration]; painted barges burn green/blue;
-  "live and die" speech; half cheered, half watching smoke — wood from
-  Mother's banks, children born on decks, nobody asked them; Sira pushes
-  through crowd; green barge alight). Keep Sira wide/from-behind; aged
-  Nymeria + Mors text-only/ref consistent.
+- Batch 39 done (25 Dec 2026): c14-10..19. Strongest: c14-10 wedding,
+  c14-14 speech over burning fleet, c14-16 silent backs, c14-19 green
+  barge alight. FLAG: c14-13 burning barges have dragon-head prows —
+  wrong (redo candidate, explicit plain prows/mermaid carvings only).
+- Next batch is **40**: c14-20..29 (paint bubbling on mermaid's face;
+  she did something nobody did — took princess by arm; "My mother can't
+  find us now! If there's no boat, how will she find us?"; crowd quiet,
+  Nymeria opens mouth, frightened as in storm, shuts it, turns back to
+  her wedding; number was nothing, number was dark). Sira 12: shoot
+  over-her-shoulder/from-behind with grip on arm visible, no face
+  close-ups; aged Nymeria use batch-37 c13-13 image as ref.
 
 ## Batch 23 (done 24 Dec 2026)
 
