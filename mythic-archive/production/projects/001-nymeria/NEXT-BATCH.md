@@ -9,8 +9,8 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 ## Progress
 
 - 490 shots total, film length about 40:11, average shot 4.7 s.
-- Made so far: chapters 1–14 complete, chapter 15 shots 01–09 (389
-  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 101 to go.
+- Made so far: chapters 1–14 complete, chapter 15 shots 01–19 (399
+  storyboard shots), trailer (ctr) 01–10, title (cti) 01–03. 91 to go.
 - Batch 33 done (25 Dec 2026): c12-03..12 all uploaded (first 5, then the
   rate-limited 5 retried successfully). Strongest: c12-09/c12-10 Druselka in
   the moonlit sea, c12-06 wall/cairns with Sira distant. Minor flags: c11-22
@@ -48,13 +48,17 @@ must be pushed there after every batch (see mythic-archive/BACKUP.md).
 - Batch 41 done (25 Dec 2026): c14-30 + c15-01..09, chapter 14 complete.
   Strongest: c15-05 sword didn't come, c15-06 forge, c15-07 chain placed,
   c15-08/09 ice wall. Minor flag: c15-01 map shows garbled lettering.
-- Next batch is **42**: c15-10..19 ("But you do"; Yorick Yronwood the
-  Bloodroyal, eleven years; Boneway pass, kills her husband Mors —
-  aftermath, no gore; four daughters, no husband, no ships; war in a
-  country not hers; lords wait for her to run; nothing to run in; two
-  years later Yorick kneels in dust; laughed-at girl won; ruled 27
-  years, dozen murder attempts). Aged Nymeria ref as before; keep
-  Boneway non-graphic; daughters distant/wide only.
+- Batch 42 done (25 Dec 2026): c15-10..19. Strongest: c15-12 Boneway
+  aftermath (non-graphic), c15-13 four daughters, c15-16 burnt harbour,
+  c15-17 Yorick kneels, c15-19 calm queen/dagger. Minor flag: c15-10
+  golden chain links rendered monumental-scale in snow.
+- Next batch is **43**: c15-20..26 finish chapter 15 (invasions thrown
+  out; married twice more, let neither give an order; songs gave her a
+  sword, she never carried one; leaves coastal feasts early; window
+  facing south to sea; guards notice lips moving; as if counting),
+  then chapter 16 "What she saw at Yeen" c16-01..03 (some never forgave
+  her; morning after fire, black timbers pulled from sand; scraped to
+  clean wood). Aged Nymeria ref as before.
 
 ## Batch 23 (done 24 Dec 2026)
 
