@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>03 · Paper Collage — புராணங்கள்</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#a97e4f;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .kraft{position:absolute;inset:0;background:
+      radial-gradient(circle at 22% 30%,rgba(255,240,210,.20) 0,rgba(255,240,210,0) 190px),
+      radial-gradient(circle at 80% 70%,rgba(60,35,10,.22) 0,rgba(60,35,10,0) 260px),
+      linear-gradient(160deg,#b0824f 0%,#9a6c3c 55%,#86603a 100%)}
+    .card{position:absolute;background:#fdfaf2;padding:16px 16px 44px 16px;box-shadow:0 22px 44px rgba(40,22,4,.45)}
+    .card img{display:block;width:100%;height:100%;object-fit:cover}
+    .tape{position:absolute;width:150px;height:38px;background:rgba(246,232,190,.82);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+    .lbl{position:absolute;background:#f4e7c8;border:2px solid #7a5a2e;color:#4a3517;font-weight:700;
+      padding:10px 22px;font-size:30px;box-shadow:0 8px 18px rgba(40,22,4,.35)}
+    .pinred{position:absolute;width:22px;height:22px;border-radius:50%;background:#c92a1d;box-shadow:0 3px 6px rgba(0,0,0,.4)}
+    .torn{clip-path:polygon(2% 4%,97% 0%,100% 94%,94% 100%,3% 97%,0% 88%)}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/playful.wav" data-start="0" data-duration="12" data-track-index="20" data-volume="0.55"></audio>
+<div id="c1" class="clip scene " data-start="0" data-duration="4.2" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;background:#a97e4f;z-index:1"><div id="c1-fade" style="position:absolute;inset:0"><div class="kraft"></div><div id="c1-chart" class="card torn" style="left:110px;top:110px;width:980px;height:620px;transform:rotate(-1.6deg)"><img src="assets/images/01_night_village.jpg"/></div><svg id="c1-ring" width="360" height="220" viewBox="0 0 360 220" style="position:absolute;left:660px;top:170px;z-index:6"><ellipse cx="180" cy="110" rx="165" ry="92" fill="none" stroke="#c92a1d" stroke-width="9" stroke-linecap="round" stroke-dasharray="760 60" transform="rotate(-8 180 110)"/></svg><svg id="c1-arrow" width="300" height="180" viewBox="0 0 300 180" style="position:absolute;left:940px;top:330px;z-index:6"><path d="M10,30 C110,10 210,60 258,130" fill="none" stroke="#c92a1d" stroke-width="9" stroke-linecap="round"/><path d="M258,130 l-8,-34 M258,130 l-36,-4" stroke="#c92a1d" stroke-width="9" stroke-linecap="round"/></svg><div id="c1-sage" class="card torn" style="left:1240px;top:170px;width:520px;height:640px;transform:rotate(2deg)"><img src="assets/images/10_old_sage.jpg"/></div><div id="c1-tape" class="tape" style="left:330px;top:86px;transform:rotate(-24deg);z-index:7"></div><div id="c1-lbl" class="lbl ta" style="left:1380px;top:820px;transform:rotate(-2deg);z-index:7">புராணங்கள்</div><div id="c1-cap" class="ta" style="position:absolute;left:130px;top:840px;font-size:36px;color:#3d2a10;font-weight:700">வானத்து வரைபடம்</div></div></div><div id="c2" class="clip scene " data-start="4.2" data-duration="3.8" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;background:#a97e4f;z-index:2"><div id="c2-fade" style="position:absolute;inset:0"><div class="kraft"></div><svg width="1920" height="1080" viewBox="0 0 1920 1080" style="position:absolute;inset:0;z-index:3"><path id="c2-string" d="M520,360 C900,300 1050,520 1420,430" fill="none" stroke="#c92a1d" stroke-width="6"/></svg><div id="c2-e" class="card" style="left:180px;top:190px;width:660px;height:560px;transform:rotate(-3deg);z-index:5"><div class="pinred" style="left:305px;top:-12px"></div><img src="assets/images/04_elephant_hall.jpg"/></div><div id="c2-d" class="card" style="left:1080px;top:250px;width:660px;height:560px;transform:rotate(2.5deg);z-index:6"><div class="pinred" style="left:305px;top:-12px"></div><img src="assets/images/08_broken_drum.jpg"/></div><div id="c2-l1" class="lbl ta" style="left:250px;top:790px;transform:rotate(-2deg);z-index:7">யானை</div><div id="c2-l2" class="lbl ta" style="left:1180px;top:850px;transform:rotate(1.5deg);z-index:7">முரசு</div><div id="c2-tape" class="tape" style="left:880px;top:120px;transform:rotate(18deg);z-index:7"></div></div></div><div id="c3" class="clip scene " data-start="8.0" data-duration="4.0" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;background:#a97e4f;z-index:3"><div id="c3-fade" style="position:absolute;inset:0"><div class="kraft"></div><div id="c3-t" class="card" style="left:150px;top:160px;width:800px;height:620px;transform:rotate(2deg);z-index:5"><img src="assets/images/03_empty_throne.jpg"/></div><div id="c3-h" class="card torn" style="left:1010px;top:220px;width:720px;height:540px;transform:rotate(-2deg);z-index:6"><img src="assets/images/05_horse_street.jpg"/></div><div id="c3-title" class="ta" style="position:absolute;left:560px;top:820px;background:#fdf3d8;border:3px solid #7a5a2e;padding:18px 44px;font-size:56px;font-weight:900;color:#4a3517;transform:rotate(-1.5deg);box-shadow:0 14px 30px rgba(40,22,4,.4);z-index:8">காலப் பயணம்</div><div class="tape" style="left:240px;top:130px;transform:rotate(20deg);z-index:8"></div><div class="tape" style="left:1560px;top:180px;transform:rotate(-16deg);z-index:8"></div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.set("#c1-fade",{"opacity": 1},0);
+tl.fromTo("#c1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power1.out"},0);
+tl.fromTo("#c1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.4, "ease": "power1.in"},3.8);
+tl.fromTo("#c1-chart",{"opacity": 0, "y": 90, "rotation": -6},{"opacity": 1, "y": 0, "rotation": -1.6, "duration": 0.7, "ease": "back.out(1.4)"},0.25);
+tl.fromTo("#c1-sage",{"opacity": 0, "x": 120, "rotation": 8},{"opacity": 1, "x": 0, "rotation": 2, "duration": 0.7, "ease": "back.out(1.4)"},0.7);
+tl.fromTo("#c1-ring",{"opacity": 0, "scale": 0.6, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 0.5, "ease": "back.out(2)"},1.5);
+tl.fromTo("#c1-arrow",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power2.out"},1.9);
+tl.fromTo("#c1-lbl",{"opacity": 0, "y": 30},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "back.out(1.8)"},2.2);
+tl.fromTo("#c1-cap",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power2.out"},2.5);
+tl.set("#c2-fade",{"opacity": 1},4.2);
+tl.fromTo("#c2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},4.2);
+tl.fromTo("#c2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},7.65);
+tl.fromTo("#c2-e",{"opacity": 0, "y": 120, "rotation": -10},{"opacity": 1, "y": 0, "rotation": -3, "duration": 0.65, "ease": "back.out(1.5)"},4.5);
+tl.fromTo("#c2-d",{"opacity": 0, "y": 120, "rotation": 9},{"opacity": 1, "y": 0, "rotation": 2.5, "duration": 0.65, "ease": "back.out(1.5)"},5.0);
+tl.fromTo("#c2-string",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power2.out"},5.7);
+tl.fromTo("#c2-l1",{"opacity": 0, "scale": 0.7},{"opacity": 1, "scale": 1, "duration": 0.4, "ease": "back.out(2)"},6.1);
+tl.fromTo("#c2-l2",{"opacity": 0, "scale": 0.7},{"opacity": 1, "scale": 1, "duration": 0.4, "ease": "back.out(2)"},6.4);
+tl.set("#c3-fade",{"opacity": 1},8.0);
+tl.fromTo("#c3-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},8.0);
+tl.fromTo("#c3-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},11.65);
+tl.fromTo("#c3-t",{"opacity": 0, "y": 110, "rotation": -5},{"opacity": 1, "y": 0, "rotation": 2, "duration": 0.65, "ease": "back.out(1.5)"},8.3);
+tl.fromTo("#c3-h",{"opacity": 0, "y": 110, "rotation": 6},{"opacity": 1, "y": 0, "rotation": -2, "duration": 0.65, "ease": "back.out(1.5)"},8.7);
+tl.fromTo("#c3-title",{"opacity": 0, "scale": 0.75, "rotation": -5},{"opacity": 1, "scale": 1, "rotation": -1.5, "duration": 0.55, "ease": "back.out(1.7)"},9.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

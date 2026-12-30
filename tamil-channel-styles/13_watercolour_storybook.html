@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>13 · Watercolour Storybook — வானத்தைப் படைத்தவர்கள்</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#f7f2e7;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .wc-paper{position:absolute;inset:0;background:
+      radial-gradient(circle at 15% 20%,rgba(190,160,110,.16) 0,rgba(190,160,110,0) 250px),
+      radial-gradient(circle at 85% 82%,rgba(120,150,160,.14) 0,rgba(120,150,160,0) 300px),
+      linear-gradient(160deg,#faf5ea 0%,#f3ecdc 60%,#eee3cd 100%)}
+    .wc-blob{position:absolute;overflow:hidden;box-shadow:0 24px 54px rgba(90,70,40,.18)}
+    .wc-blob img{position:absolute;left:-8%;top:-8%;width:116%;height:116%;object-fit:cover}
+    .wc-wash{position:absolute;border-radius:58% 42% 55% 45%/52% 58% 42% 48%;z-index:1}
+    .wc-b1{border-radius:58% 42% 56% 44%/54% 46% 58% 42%}
+    .wc-b2{border-radius:42% 58% 44% 56%/58% 42% 56% 44%}
+    .wc-b3{border-radius:52% 48% 60% 40%/44% 56% 44% 56%}
+    .wc-cap{position:absolute;left:120px;bottom:70px;font-size:36px;color:#4a3d28;z-index:10;letter-spacing:1px}
+    .wc-caret{display:inline-block;width:12px;height:38px;background:#4a3d28;vertical-align:-6px;margin-left:8px}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/water.wav" data-start="0" data-duration="13" data-track-index="20" data-volume="0.75"></audio>
+<div id="w1" class="clip scene " data-start="0" data-duration="4.4" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;background:#f7f2e7;z-index:1"><div id="w1-fade" style="position:absolute;inset:0"><div class="wc-paper"></div><div id="w1-wash" class="wc-wash" style="left:140px;top:90px;width:1230px;height:760px;background:radial-gradient(circle at 45% 45%,rgba(64,118,128,.34),rgba(64,118,128,0) 70%)"></div><div id="w1-img" class="wc-blob wc-b1" style="left:210px;top:150px;width:1080px;height:640px;z-index:3"><img id="w1-img2" src="assets/images/01_night_village.jpg"/></div><div id="w1-cap" class="wc-cap ta">ஒரு கிராமத்தில், வானம் பேசியது...</div></div></div><div id="w2" class="clip scene " data-start="4.4" data-duration="4.4" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;background:#f7f2e7;z-index:2"><div id="w2-fade" style="position:absolute;inset:0"><div class="wc-paper"></div><div id="w2-wash" class="wc-wash" style="left:1020px;top:120px;width:760px;height:760px;background:radial-gradient(circle at 50% 45%,rgba(196,124,58,.30),rgba(196,124,58,0) 70%)"></div><div id="w2-img" class="wc-blob wc-b2" style="left:1090px;top:190px;width:620px;height:620px;z-index:3"><img id="w2-img2" src="assets/images/10_old_sage.jpg" style="object-position:8% 50%"/></div><div id="w2-cimg" class="wc-blob wc-b3" style="left:170px;top:210px;width:720px;height:500px;z-index:4"><img id="w2-cimg2" src="assets/images/02_comet_sea.jpg"/></div><div id="w2-cap" class="wc-cap ta">புலவர் அந்த வெளிச்சத்தைப் பாத்தாரு</div></div></div><div id="w3" class="clip scene " data-start="8.8" data-duration="4.2" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;background:#f7f2e7;z-index:3"><div id="w3-fade" style="position:absolute;inset:0"><div class="wc-paper"></div><div id="w3-a" class="wc-blob wc-b1" style="left:150px;top:140px;width:520px;height:420px;z-index:3"><img src="assets/images/04_elephant_hall.jpg"/></div><div id="w3-b" class="wc-blob wc-b2" style="left:720px;top:210px;width:500px;height:400px;z-index:4"><img src="assets/images/03_empty_throne.jpg"/></div><div id="w3-c" class="wc-blob wc-b3" style="left:1270px;top:140px;width:520px;height:420px;z-index:3"><img src="assets/images/05_horse_street.jpg"/></div><div id="w3-t" class="ta" style="position:absolute;left:0;width:1920px;top:660px;text-align:center;font-size:88px;font-weight:700;color:#3d3220;z-index:5">வானத்தைப் படைத்தவர்கள்</div><div id="w3-s" class="ta" style="position:absolute;left:0;width:1920px;top:790px;text-align:center;font-size:34px;color:#7a6a4d;z-index:5">ஒரு வண்ணக் கதை</div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.set("#w1-fade",{"opacity": 1},0);
+tl.fromTo("#w1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.45, "ease": "power1.out"},0);
+tl.fromTo("#w1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.45, "ease": "power1.in"},3.95);
+tl.fromTo("#w1-wash",{"opacity": 0, "scale": 0.5, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.6, "ease": "sine.out"},0.2);
+tl.fromTo("#w1-img",{"opacity": 0, "scale": 0.55, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.8, "ease": "sine.out"},0.5);
+tl.fromTo("#w1-img2",{"scale": 1.1},{"scale": 1.02, "duration": 3.8, "ease": "none"},0.5);
+tl.fromTo("#w1-cap",{"opacity": 0},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},1.6);
+tl.set("#w2-fade",{"opacity": 1},4.4);
+tl.fromTo("#w2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.45, "ease": "power1.out"},4.4);
+tl.fromTo("#w2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.45, "ease": "power1.in"},8.35);
+tl.fromTo("#w2-wash",{"opacity": 0, "scale": 0.5, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.6, "ease": "sine.out"},4.6);
+tl.fromTo("#w2-img",{"opacity": 0, "scale": 0.55, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.8, "ease": "sine.out"},4.9);
+tl.fromTo("#w2-cimg",{"opacity": 0, "scale": 0.5, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.6, "ease": "sine.out"},5.6);
+tl.fromTo("#w2-cap",{"opacity": 0},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},6.4);
+tl.set("#w3-fade",{"opacity": 1},8.8);
+tl.fromTo("#w3-fade",{"opacity": 0},{"opacity": 1, "duration": 0.45, "ease": "power1.out"},8.8);
+tl.fromTo("#w3-fade",{"opacity": 1},{"opacity": 0, "duration": 0.45, "ease": "power1.in"},12.55);
+tl.fromTo("#w3-a",{"opacity": 0, "scale": 0.55, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.2, "ease": "sine.out"},9.1);
+tl.fromTo("#w3-b",{"opacity": 0, "scale": 0.55, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.2, "ease": "sine.out"},9.6);
+tl.fromTo("#w3-c",{"opacity": 0, "scale": 0.55, "transformOrigin": "50% 50%"},{"opacity": 1, "scale": 1, "duration": 1.2, "ease": "sine.out"},10.1);
+tl.fromTo("#w3-t",{"opacity": 0, "y": 30},{"opacity": 1, "y": 0, "duration": 0.9, "ease": "sine.out"},10.6);
+tl.fromTo("#w3-s",{"opacity": 0},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},11.3);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

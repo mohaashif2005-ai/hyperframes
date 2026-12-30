@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1920"/>
+<title>14 · Quiz Short — புராணங்கள் எத்தனை பாடு இருக்கு?</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#3b1470;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .q-rays{position:absolute;left:-960px;top:-960px;width:3000px;height:3000px;z-index:1;
+      background:repeating-conic-gradient(from 0deg at 50% 50%,#4c1d95 0deg 9deg,#5b21b6 9deg 18deg)}
+    .q-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(10,2,30,.55) 100%);z-index:2}
+    .q-tag{display:inline-block;background:#ffd23e;color:#3b1470;font-weight:900;font-size:38px;
+      padding:14px 36px;border-radius:60px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+    .q-opt{display:block;width:640px;margin:0 auto;background:#fff;color:#241043;font-size:64px;font-weight:900;
+      padding:26px 0;border-radius:90px;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.5)}
+    .q-timerwrap{width:760px;height:26px;background:rgba(255,255,255,.25);border-radius:20px;overflow:hidden;margin:0 auto}
+    .q-timerbar{height:100%;width:100%;background:#ffd23e;transform-origin:left center}
+    .q-confetti{position:absolute;width:22px;height:34px;z-index:14}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9" data-width="1080" data-height="1920">
+<audio id="music" class="clip" src="assets/audio/playful.wav" data-start="0" data-duration="9" data-track-index="20" data-volume="0.8"></audio>
+<div id="q1" class="clip scene " data-start="0" data-duration="9" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;background:#3b1470;z-index:1"><div id="q1-fade" style="position:absolute;inset:0"><div id="q-rays" class="q-rays"></div><div class="q-vig"></div><div id="q-tagwrap" style="position:absolute;left:0;width:1080px;top:120px;text-align:center;z-index:6"><span class="q-tag ta">இந்திய வரலாறு</span></div><div id="q-q" class="ta" style="position:absolute;left:60px;width:960px;top:240px;text-align:center;font-size:76px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 8px 34px rgba(0,0,0,.6);z-index:6">புராணங்கள் எத்தனை<br/>பாடு இருக்கு?</div><div id="q-scroll" style="position:absolute;left:290px;top:560px;width:500px;height:380px;border:8px solid #fff;border-radius:18px;overflow:hidden;transform:rotate(-3deg);box-shadow:0 24px 60px rgba(0,0,0,.55);z-index:5"><img src="assets/images/07_manuscript.jpg" style="width:100%;height:100%;object-fit:cover"/></div><div style="position:absolute;left:0;width:1080px;top:1010px;z-index:7;display:flex;flex-direction:column;gap:30px"><span id="q-o1" class="q-opt">100</span><span id="q-o2" class="q-opt">250</span><span id="q-o3" class="q-opt" style="position:relative">400<span id="q-check" style="position:absolute;right:-30px;top:-24px;width:84px;height:84px;border-radius:50%;background:#57b25e;color:#fff;font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.5);opacity:0">✓</span></span></div><div style="position:absolute;left:160px;width:760px;top:1520px;z-index:7"><div class="q-timerwrap"><div id="q-timer" class="q-timerbar"></div></div></div><div id="q-win" class="ta" style="position:absolute;left:0;width:1080px;top:1620px;text-align:center;font-size:72px;font-weight:900;color:#7dff8a;text-shadow:0 8px 34px rgba(0,0,0,.65);z-index:13;opacity:0">சரி! சூப்பர்!</div><div id="qc0" class="q-confetti" style="left:120px;top:300px;background:#ffd23e;transform:rotate(-35deg)"></div><div id="qc1" class="q-confetti" style="left:300px;top:180px;background:#ff5a3c;transform:rotate(2deg)"></div><div id="qc2" class="q-confetti" style="left:520px;top:340px;background:#57b25e;transform:rotate(-31deg)"></div><div id="qc3" class="q-confetti" style="left:740px;top:220px;background:#4da3ff;transform:rotate(6deg)"></div><div id="qc4" class="q-confetti" style="left:900px;top:380px;background:#ff7ac8;transform:rotate(-27deg)"></div><div id="qc5" class="q-confetti" style="left:200px;top:560px;background:#ffd23e;transform:rotate(10deg)"></div><div id="qc6" class="q-confetti" style="left:860px;top:620px;background:#ff5a3c;transform:rotate(-23deg)"></div><div id="qc7" class="q-confetti" style="left:420px;top:140px;background:#57b25e;transform:rotate(14deg)"></div><div id="qc8" class="q-confetti" style="left:640px;top:480px;background:#4da3ff;transform:rotate(-19deg)"></div><div id="qc9" class="q-confetti" style="left:90px;top:760px;background:#ff7ac8;transform:rotate(18deg)"></div><div id="qc10" class="q-confetti" style="left:950px;top:860px;background:#ffd23e;transform:rotate(-15deg)"></div><div id="qc11" class="q-confetti" style="left:740px;top:700px;background:#ff5a3c;transform:rotate(22deg)"></div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.fromTo("#q-rays",{"rotation": 0, "transformOrigin": "50% 50%"},{"rotation": 24, "duration": 8.6, "ease": "none"},0.1);
+tl.fromTo("#q-tagwrap",{"opacity": 0, "y": -40},{"opacity": 1, "y": 0, "duration": 0.5, "ease": "back.out(1.8)"},0.25);
+tl.fromTo("#q-q",{"opacity": 0, "scale": 0.8},{"opacity": 1, "scale": 1, "duration": 0.55, "ease": "back.out(1.5)"},0.5);
+tl.fromTo("#q-scroll",{"opacity": 0, "y": 80, "rotation": -10},{"opacity": 1, "y": 0, "rotation": -3, "duration": 0.6, "ease": "back.out(1.4)"},1.0);
+tl.fromTo("#q-o1",{"opacity": 0, "y": 60},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "back.out(1.8)"},1.7);
+tl.fromTo("#q-o2",{"opacity": 0, "y": 60},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "back.out(1.8)"},2.05);
+tl.fromTo("#q-o3",{"opacity": 0, "y": 60},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "back.out(1.8)"},2.4);
+tl.fromTo("#q-timer",{"scaleX": 1},{"scaleX": 0, "duration": 4.4, "ease": "none"},2.6);
+tl.fromTo("#qc0",{"opacity": 0, "y": -60},{"opacity": 1, "y": 320, "rotation": -60, "duration": 1.4, "ease": "power1.out"},7.05);
+tl.fromTo("#qc1",{"opacity": 0, "y": -60},{"opacity": 1, "y": 380, "rotation": -7, "duration": 1.4, "ease": "power1.out"},7.12);
+tl.fromTo("#qc2",{"opacity": 0, "y": -60},{"opacity": 1, "y": 440, "rotation": 46, "duration": 1.4, "ease": "power1.out"},7.1899999999999995);
+tl.fromTo("#qc3",{"opacity": 0, "y": -60},{"opacity": 1, "y": 500, "rotation": -21, "duration": 1.4, "ease": "power1.out"},7.26);
+tl.fromTo("#qc4",{"opacity": 0, "y": -60},{"opacity": 1, "y": 320, "rotation": 32, "duration": 1.4, "ease": "power1.out"},7.33);
+tl.fromTo("#qc5",{"opacity": 0, "y": -60},{"opacity": 1, "y": 380, "rotation": -35, "duration": 1.4, "ease": "power1.out"},7.3999999999999995);
+tl.fromTo("#qc6",{"opacity": 0, "y": -60},{"opacity": 1, "y": 440, "rotation": 18, "duration": 1.4, "ease": "power1.out"},7.05);
+tl.fromTo("#qc7",{"opacity": 0, "y": -60},{"opacity": 1, "y": 500, "rotation": -49, "duration": 1.4, "ease": "power1.out"},7.12);
+tl.fromTo("#qc8",{"opacity": 0, "y": -60},{"opacity": 1, "y": 320, "rotation": 4, "duration": 1.4, "ease": "power1.out"},7.1899999999999995);
+tl.fromTo("#qc9",{"opacity": 0, "y": -60},{"opacity": 1, "y": 380, "rotation": 57, "duration": 1.4, "ease": "power1.out"},7.26);
+tl.fromTo("#qc10",{"opacity": 0, "y": -60},{"opacity": 1, "y": 440, "rotation": -10, "duration": 1.4, "ease": "power1.out"},7.33);
+tl.fromTo("#qc11",{"opacity": 0, "y": -60},{"opacity": 1, "y": 500, "rotation": 43, "duration": 1.4, "ease": "power1.out"},7.3999999999999995);
+tl.fromTo("#q-o3",{"backgroundColor": "#ffffff", "color": "#241043"},{"backgroundColor": "#57b25e", "color": "#ffffff", "duration": 0.4, "ease": "power2.out"},7.0);
+tl.fromTo("#q-check",{"opacity": 0, "scale": 0.3},{"opacity": 1, "scale": 1, "duration": 0.45, "ease": "back.out(2.2)"},7.1);
+tl.fromTo("#q-win",{"opacity": 0, "scale": 0.7},{"opacity": 1, "scale": 1, "duration": 0.5, "ease": "back.out(1.8)"},7.3);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>06 · Silent Film — வானத்து நட்சத்திரமும்... முற்றும்</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#171310;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .sf-border{position:absolute;left:56px;right:56px;top:44px;bottom:44px;border:3px solid rgba(232,216,178,.85);z-index:20;pointer-events:none}
+    .sf-border2{position:absolute;inset:14px;border:1.5px solid rgba(232,216,178,.6)}
+    .sf-dia{position:absolute;left:50%;top:50%;width:1500px;height:620px;margin-left:-750px;margin-top:-310px;
+      border:3px solid rgba(232,216,178,.9);transform:rotate(45deg) scale(.72,.72);z-index:5}
+    .sf-dia2{position:absolute;left:50%;top:50%;width:1420px;height:545px;margin-left:-710px;margin-top:-272px;
+      border:1.5px solid rgba(232,216,178,.65);transform:rotate(45deg) scale(.72,.72);z-index:5}
+    .sf-title{position:absolute;left:0;width:1920px;text-align:center;color:#e8d8b2;z-index:22;
+      text-shadow:0 0 22px rgba(0,0,0,.9)}
+    .sf-vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 46%,rgba(8,5,2,.82) 100%);z-index:15}
+    .sf-sprocket{position:absolute;top:0;width:34px;height:1080px;z-index:16;opacity:.55;
+      background:repeating-linear-gradient(180deg,transparent 0 26px,rgba(232,216,178,.5) 26px 52px,transparent 52px 78px)}
+    .sf-grain{position:absolute;inset:-120px;background-image:url('assets/images/grain.png');background-size:512px 512px;opacity:.16;z-index:17;mix-blend-mode:screen}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/silent.wav" data-start="0" data-duration="14" data-track-index="20" data-volume="0.8"></audio>
+<div id="sf1" class="clip scene " data-start="0" data-duration="4.4" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;background:#171310;z-index:1"><div id="sf1-fade" style="position:absolute;inset:0"><div class="sf-dia"></div><div class="sf-dia2"></div><div id="sf-t1" class="sf-title serifta" style="top:44%;font-size:76px;font-weight:400;letter-spacing:4px">வானத்து நட்சத்திரமும்</div><div id="sf-t1s" class="sf-title ta" style="top:56%;font-size:30px;color:#c9b48a">— ஒரு பழைய கதை —</div><div class="sf-vig"></div><div class="sf-border"><div class="sf-border2"></div></div><div class="sf-sprocket" style="left:14px"></div><div class="sf-sprocket" style="right:14px"></div><div id="sf-grain1" class="sf-grain"></div></div></div><div id="sf2" class="clip scene " data-start="4.4" data-duration="4.4" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;z-index:2"><div id="sf2-fade" style="position:absolute;inset:0"><img id="sf2-img" class="bgimg " src="assets/images/sepia_comet.jpg" alt="" style=""/><div id="sf-cap2" class="sf-title serifta" style="top:84px;font-size:56px">ஐயோ! அது என்ன?</div><div class="sf-vig"></div><div class="sf-border"><div class="sf-border2"></div></div><div class="sf-sprocket" style="left:14px"></div><div class="sf-sprocket" style="right:14px"></div></div></div><div id="sf3" class="clip scene " data-start="8.8" data-duration="3.2" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;z-index:3"><div id="sf3-fade" style="position:absolute;inset:0"><img id="sf3-img" class="bgimg " src="assets/images/sepia_sage.jpg" alt="" style=""/><div id="sf-cap3" class="sf-title serifta" style="bottom:88px;font-size:60px">புலவர் வானத்தைப் பாத்தாரு</div><div id="sf-flick" style="position:absolute;inset:0;background:#e8d8b2;opacity:0;z-index:14"></div><div class="sf-vig"></div><div class="sf-border"><div class="sf-border2"></div></div></div></div><div id="sf4" class="clip scene " data-start="12.0" data-duration="2.0" data-track-index="3" style="position:absolute;inset:0;overflow:hidden;background:#171310;z-index:4"><div id="sf4-fade" style="position:absolute;inset:0"><div class="sf-dia"></div><div class="sf-dia2"></div><div id="sf-end" class="sf-title serifta" style="top:44%;font-size:110px;font-weight:700;letter-spacing:10px">முற்றும்</div><div class="sf-vig"></div><div class="sf-border"><div class="sf-border2"></div></div><div class="sf-sprocket" style="left:14px"></div><div class="sf-sprocket" style="right:14px"></div><div id="sf-grain1" class="sf-grain"></div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.set("#sf1-fade",{"opacity": 1},0);
+tl.fromTo("#sf1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power1.out"},0);
+tl.fromTo("#sf1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.5, "ease": "power1.in"},3.9);
+tl.fromTo("#sf-t1",{"opacity": 0},{"opacity": 1, "duration": 0.9, "ease": "power1.out"},0.5);
+tl.fromTo("#sf-t1s",{"opacity": 0},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},1.2);
+tl.fromTo("#sf-grain1",{"x": 0, "y": 0},{"x": -60, "y": 40, "duration": 4.0, "ease": "steps(8)"},0);
+tl.fromTo("#sf2-img",{"scale": 1.07, "xPercent": 0, "yPercent": 0},{"scale": 1.2, "xPercent": 0, "yPercent": 0, "duration": 4.3500000000000005, "ease": "none"},4.4);
+tl.set("#sf2-fade",{"opacity": 1},4.4);
+tl.fromTo("#sf2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.45, "ease": "power1.out"},4.4);
+tl.fromTo("#sf2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.45, "ease": "power1.in"},8.35);
+tl.fromTo("#sf-cap2",{"opacity": 0, "scale": 1.15},{"opacity": 1, "scale": 1, "duration": 0.7, "ease": "power2.out"},5.2);
+tl.fromTo("#sf3-img",{"scale": 1.16, "xPercent": -2, "yPercent": 1},{"scale": 1.16, "xPercent": 2, "yPercent": -1, "duration": 3.1500000000000004, "ease": "none"},8.8);
+tl.set("#sf3-fade",{"opacity": 1},8.8);
+tl.fromTo("#sf3-fade",{"opacity": 0},{"opacity": 1, "duration": 0.45, "ease": "power1.out"},8.8);
+tl.fromTo("#sf3-fade",{"opacity": 1},{"opacity": 0, "duration": 0.45, "ease": "power1.in"},11.55);
+tl.fromTo("#sf-cap3",{"opacity": 0},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},9.4);
+tl.fromTo("#sf-flick",{"opacity": 0},{"opacity": 0.1, "keyframes": [{"opacity": 0, "duration": 0.3}, {"opacity": 0.12, "duration": 0.08}, {"opacity": 0, "duration": 0.25}, {"opacity": 0.08, "duration": 0.08}, {"opacity": 0, "duration": 1.4}], "duration": 0.12, "ease": "power1.inOut"},9.0);
+tl.set("#sf4-fade",{"opacity": 1},12.0);
+tl.fromTo("#sf4-fade",{"opacity": 0},{"opacity": 1, "duration": 0.6, "ease": "power1.out"},12.0);
+tl.fromTo("#sf4-fade",{"opacity": 1},{"opacity": 0, "duration": 0.6, "ease": "power1.in"},13.4);
+tl.fromTo("#sf-end",{"opacity": 0, "scale": 0.8},{"opacity": 1, "scale": 1, "duration": 0.8, "ease": "power2.out"},12.3);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>16 · Sci-Fi Scan HUD — தடயம் 02 · முரசு</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#04181c;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .hud-bg{position:absolute;inset:0;background:radial-gradient(ellipse at center,#07282e 0%,#04181c 70%)}
+    .hud-corner{position:absolute;width:90px;height:90px;z-index:12;border-color:#39d5c0;border-style:solid}
+    .hud-call{position:absolute;background:rgba(4,24,28,.82);border:2px solid #39d5c0;color:#aef2e4;
+      font-family:'Noto Sans Tamil','JetBrains Mono',monospace;padding:16px 22px;font-size:31px;line-height:1.45;z-index:11;
+      box-shadow:0 0 26px rgba(57,213,192,.25)}
+    .hud-call b{color:#ffffff}
+    .hud-tag{position:absolute;color:#7df0dd;background:rgba(4,24,28,.82);padding:8px 14px;font-family:'JetBrains Mono',monospace;font-size:28px;letter-spacing:3px;z-index:11}
+    .hud-scan{position:absolute;left:0;width:1920px;height:7px;background:linear-gradient(90deg,transparent,#39d5c0 18%,#aef2e4 50%,#39d5c0 82%,transparent);
+      box-shadow:0 0 30px rgba(57,213,192,.8);z-index:10}
+    .hud-frame{position:absolute;border:3px solid rgba(57,213,192,.9);z-index:6;box-shadow:inset 0 0 60px rgba(57,213,192,.12)}
+    .hud-grid{position:absolute;inset:0;z-index:2;opacity:.5;
+      background:linear-gradient(rgba(57,213,192,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(57,213,192,.10) 1px,transparent 1px);
+      background-size:96px 96px}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/news.wav" data-start="0" data-duration="12" data-track-index="20" data-volume="0.75"></audio>
+<div id="hud-top" class="clip" data-start="0" data-duration="12" data-track-index="16" style="position:absolute;inset:0;overflow:hidden;z-index:17;pointer-events:none"><div class="hud-grid"></div><div class="hud-corner" style="left:54px;top:48px;border-width:5px 0 0 5px"></div><div class="hud-corner" style="right:54px;top:48px;border-width:5px 5px 0 0"></div><div class="hud-corner" style="left:54px;bottom:48px;border-width:0 0 5px 5px"></div><div class="hud-corner" style="right:54px;bottom:48px;border-width:0 5px 5px 0"></div><div class="hud-tag" style="left:180px;top:64px">SCAN.SYS // TAMIL-ARCHIVE</div><div id="hud-clock" class="hud-tag" style="right:180px;top:64px;text-align:right">T+00:00</div><svg id="hud-reticle" width="340" height="340" viewBox="0 0 340 340" style="position:absolute;left:790px;top:370px;z-index:9"><circle cx="170" cy="170" r="150" fill="none" stroke="#39d5c0" stroke-width="5" stroke-dasharray="70 26"/><circle cx="170" cy="170" r="112" fill="none" stroke="#aef2e4" stroke-width="3" stroke-dasharray="10 16"/><path d="M170,0 L170,52 M170,288 L170,340 M0,170 L52,170 M288,170 L340,170" stroke="#39d5c0" stroke-width="6"/></svg><svg width="620" height="90" viewBox="0 0 620 90" style="position:absolute;left:650px;bottom:74px;z-index:9"><polyline id="hud-wave" points="0,45 60,45 85,10 110,80 135,45 220,45 245,18 270,72 295,45 380,45 405,8 430,82 455,45 620,45" fill="none" stroke="#39d5c0" stroke-width="4"/></svg></div><div id="h1" class="clip scene " data-start="0" data-duration="4" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;z-index:1"><div id="h1-fade" style="position:absolute;inset:0"><img id="h1-img" class="bgimg " src="assets/images/08_broken_drum.jpg" alt="" style=""/><div class="hud-frame" id="h1-fr" style="left:360px;top:150px;width:1200px;height:760px"></div><div id="h1-call" class="hud-call ta" style="left:1290px;top:560px"><b>தடயம் 02 · முரசு</b><br/>நிலை: உடைந்தது<br/>பொருள்: வெண்கலம்</div><div id="h1-tag" class="hud-tag" style="left:1180px;top:120px">OBJ_02 ▸ 72%</div><div id="h1-scan" class="hud-scan" style="top:0"></div></div></div><div id="h2" class="clip scene " data-start="4" data-duration="4" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;z-index:2"><div id="h2-fade" style="position:absolute;inset:0"><img id="h2-img" class="bgimg " src="assets/images/03_empty_throne.jpg" alt="" style=""/><div class="hud-frame" id="h2-fr" style="left:460px;top:130px;width:1000px;height:800px"></div><div id="h2-call" class="hud-call ta" style="left:1230px;top:620px"><b>தடயம் 03 · அரியணை</b><br/>நிலை: காலி<br/>ஆண்டு: 1990</div><div id="h2-tag" class="hud-tag" style="left:1240px;top:100px">OBJ_03 ▸ EMPTY</div><div id="h2-scan" class="hud-scan" style="top:0"></div></div></div><div id="h3" class="clip scene " data-start="8" data-duration="4" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;z-index:3"><div id="h3-fade" style="position:absolute;inset:0"><img id="h3-img" class="bgimg " src="assets/images/02_comet_sea.jpg" alt="" style=""/><div class="hud-frame" id="h3-fr" style="left:270px;top:150px;width:1380px;height:760px"></div><div id="h3-call" class="hud-call ta" style="left:180px;top:700px"><b>சமிக்ஞை · எரி நட்சத்திரம்</b><br/>திசை: கிழக்கு<br/>நாள்: 1982</div><div id="h3-tag" class="hud-tag" style="left:180px;top:120px">SIG_01 ▸ INCOMING</div><div id="h3-scan" class="hud-scan" style="top:0"></div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.fromTo("#hud-reticle",{"rotation": 0, "transformOrigin": "50% 50%"},{"rotation": 220, "duration": 11.6, "ease": "none"},0.1);
+tl.fromTo("#hud-clock",{"opacity": 1},{"opacity": 0.55, "duration": 0.5, "ease": "steps(2)"},0.2);
+tl.fromTo("#h1-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 3.95, "ease": "none"},0);
+tl.set("#h1-fade",{"opacity": 1},0);
+tl.fromTo("#h1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power1.out"},0);
+tl.fromTo("#h1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.4, "ease": "power1.in"},3.6);
+tl.fromTo("#h1-scan",{"y": 60},{"y": 1000, "duration": 3.5, "ease": "none"},0.25);
+tl.fromTo("#h1-call",{"opacity": 0, "x": 40},{"opacity": 1, "x": 0, "duration": 0.5, "ease": "power3.out"},0.7);
+tl.fromTo("#h1-tag",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power2.out"},0.5);
+tl.fromTo("#h1-fr",{"opacity": 0.2},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},0.4);
+tl.fromTo("#h2-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 3.95, "ease": "none"},4);
+tl.set("#h2-fade",{"opacity": 1},4);
+tl.fromTo("#h2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power1.out"},4);
+tl.fromTo("#h2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.4, "ease": "power1.in"},7.6);
+tl.fromTo("#h2-scan",{"y": 60},{"y": 1000, "duration": 3.5, "ease": "none"},4.25);
+tl.fromTo("#h2-call",{"opacity": 0, "x": 40},{"opacity": 1, "x": 0, "duration": 0.5, "ease": "power3.out"},4.7);
+tl.fromTo("#h2-tag",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power2.out"},4.5);
+tl.fromTo("#h2-fr",{"opacity": 0.2},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},4.4);
+tl.fromTo("#h3-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 3.95, "ease": "none"},8);
+tl.set("#h3-fade",{"opacity": 1},8);
+tl.fromTo("#h3-fade",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power1.out"},8);
+tl.fromTo("#h3-fade",{"opacity": 1},{"opacity": 0, "duration": 0.4, "ease": "power1.in"},11.6);
+tl.fromTo("#h3-scan",{"y": 60},{"y": 1000, "duration": 3.5, "ease": "none"},8.25);
+tl.fromTo("#h3-call",{"opacity": 0, "x": 40},{"opacity": 1, "x": 0, "duration": 0.5, "ease": "power3.out"},8.7);
+tl.fromTo("#h3-tag",{"opacity": 0},{"opacity": 1, "duration": 0.5, "ease": "power2.out"},8.5);
+tl.fromTo("#h3-fr",{"opacity": 0.2},{"opacity": 1, "duration": 0.8, "ease": "power2.out"},8.4);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
