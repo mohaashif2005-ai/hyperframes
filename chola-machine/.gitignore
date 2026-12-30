@@ -1,3 +1,5 @@
 renders/
 .hyperframes/
 *.zip
+build/assets/
+build/renders/

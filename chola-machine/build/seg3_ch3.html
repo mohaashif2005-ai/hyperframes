@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>The Chola Machine — seg3_ch3</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#05080d;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(2,6,10,.55) 100%);z-index:3}
+.grad{position:absolute;left:0;right:0;bottom:0;height:340px;background:linear-gradient(180deg,transparent,rgba(3,5,9,.82) 78%);z-index:3}
+.cap{position:absolute;left:120px;right:120px;bottom:64px;z-index:6;color:#E8DCC8;font-size:41px;font-weight:500;line-height:1.28;text-shadow:0 2px 18px #000,0 0 6px #000}
+.cap b{color:#C4A574;font-weight:700}
+.aitag{position:absolute;right:36px;top:30px;z-index:7;font-size:19px;letter-spacing:3px;color:#E8DCC8;opacity:.55}
+.stamp{display:inline-block;border:3px solid #B42318;color:#e0584a;padding:10px 26px;font-weight:900;letter-spacing:6px;font-size:34px;background:rgba(10,4,4,.55)}
+.bigcard{position:absolute;left:0;width:1920px;top:38%;text-align:center;z-index:6;color:#E8DCC8;font-size:104px;font-weight:900;letter-spacing:4px;text-shadow:0 6px 40px #000}
+.subcard{position:absolute;left:0;width:1920px;top:56%;text-align:center;z-index:6;color:#C4A574;font-size:40px;font-weight:700;letter-spacing:10px;text-shadow:0 3px 20px #000}
+.slam{position:absolute;left:80px;width:1760px;top:40%;text-align:center;z-index:6;color:#E8DCC8;font-size:118px;font-weight:900;line-height:1.18;letter-spacing:2px;text-shadow:0 6px 44px #000}
+.numgiant{position:absolute;left:0;width:1920px;top:30%;text-align:center;z-index:6;color:#E8DCC8;font-size:190px;font-weight:900;text-shadow:0 8px 50px #000}
+.numlab{position:absolute;left:0;width:1920px;top:56%;text-align:center;z-index:6;color:#C4A574;font-size:44px;font-weight:700;letter-spacing:6px;text-shadow:0 3px 22px #000}
+.docpanel{position:absolute;right:110px;top:190px;width:640px;z-index:6;background:#E8DCC8;color:#141210;border-radius:6px;padding:44px 48px;box-shadow:0 30px 80px rgba(0,0,0,.7)}
+.docpanel .dt{font-size:30px;font-weight:900;letter-spacing:4px;color:#B42318}
+.docpanel .db{font-size:36px;font-weight:500;line-height:1.45;margin-top:18px}
+.dtframe{position:absolute;right:96px;bottom:190px;width:620px;height:350px;z-index:6;border:4px solid #C4A574;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.75)}
+.dtframe img{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.dttag{position:absolute;right:96px;bottom:556px;z-index:7;background:#B42318;color:#fff;font-size:24px;font-weight:900;letter-spacing:3px;padding:8px 18px}
+.tcard{position:absolute;left:0;width:1920px;text-align:center;z-index:6;color:#E8DCC8;font-size:64px;font-weight:900;letter-spacing:5px;text-shadow:0 5px 34px #000}
+.tcard .n{color:#C4A574}
+.lb{position:absolute;left:0;width:1920px;background:#000;z-index:30}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="172.0" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/silent.wav" data-start="0" data-duration="172.0" data-track-index="20" data-volume="0.0"></audio>
+<div id="s0" class="clip scene " data-start="0.0" data-duration="12.0" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;z-index:1"><div id="s0-fade" style="position:absolute;inset:0"><img id="s0-img" class="bgimg " src="assets/images/batch-01/img10_fleet.jpg" alt="" style=""/><div class="vig"></div><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,5,9,.35),rgba(3,5,9,.72));z-index:4"></div><div id="s0-stamp" class="stamp" style="position:absolute;left:120px;top:96px;z-index:6">CHAPTER 3</div><div class="bigcard" id="s0-t">THE FLEET</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s1" class="clip scene " data-start="12.0" data-duration="14.0" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;z-index:2"><div id="s1-fade" style="position:absolute;inset:0"><img id="s1-img" class="bgimg " src="assets/images/batch-01/img10_fleet.jpg" alt="" style=""/><div class="vig"></div><div class="slam" id="s1-t">NOT TEMPLE BUILDERS. A SEA EMPIRE.</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s2" class="clip scene " data-start="26.0" data-duration="8.0" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;z-index:3"><div id="s2-fade" style="position:absolute;inset:0"><img id="s2-img" class="bgimg " src="assets/images/batch-01/img01_hook_vimana.jpg" alt="" style=""/><div class="vig"></div><div class="slam" id="s2-t">WHY SRIVIJAYA?</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s3" class="clip scene " data-start="34.0" data-duration="12.0" data-track-index="3" style="position:absolute;inset:0;overflow:hidden;z-index:4"><div id="s3-fade" style="position:absolute;inset:0"><img id="s3-img" class="bgimg " src="assets/images/batch-04/img31_kandalur.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s3-cap">c.988 · KANDALUR SALAI</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s4" class="clip scene " data-start="46.0" data-duration="13.0" data-track-index="4" style="position:absolute;inset:0;overflow:hidden;z-index:5"><div id="s4-fade" style="position:absolute;inset:0"><img id="s4-img" class="bgimg " src="assets/images/batch-04/img32_anuradhapura.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s4-cap">993 · LANKA TAKEN</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s5" class="clip scene " data-start="59.0" data-duration="10.0" data-track-index="5" style="position:absolute;inset:0;overflow:hidden;z-index:6"><div id="s5-fade" style="position:absolute;inset:0"><img id="s5-img" class="bgimg " src="assets/images/batch-04/img34_maldives.jpg" alt="" style=""/><div class="vig"></div><div style="position:absolute;inset:0;background:rgba(3,5,9,.38);z-index:4"></div><svg style="position:absolute;inset:0;z-index:5" viewBox="0 0 1920 1080"><polyline points="330,800 700,640 1080,500 1520,330" fill="none" stroke="#C4A574" stroke-width="10" stroke-dasharray="26 18"/><circle cx="330" cy="800" r="20" fill="#B42318"/><circle cx="1520" cy="330" r="20" fill="#B42318"/><circle cx="1080" cy="500" r="15" fill="#E8DCC8"/></svg><div class="cap" id="s5-cap"><b>MALDIVES · NAGAPATTINAM</b></div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s6" class="clip scene " data-start="69.0" data-duration="11.0" data-track-index="6" style="position:absolute;inset:0;overflow:hidden;z-index:7"><div id="s6-fade" style="position:absolute;inset:0"><img id="s6-img" class="bgimg " src="assets/images/batch-04/img36_monsoon_map.jpg" alt="" style=""/><div class="vig"></div><div style="position:absolute;inset:0;background:rgba(3,5,9,.45);z-index:4"></div><div class="numgiant" id="s6-n" style="font-size:140px">THE OCEAN&#x27;S TIMETABLE</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s7" class="clip scene " data-start="80.0" data-duration="15.0" data-track-index="7" style="position:absolute;inset:0;overflow:hidden;z-index:8"><div id="s7-fade" style="position:absolute;inset:0"><img id="s7-img" class="bgimg " src="assets/images/batch-04/img35_nagapattinam.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s7-cap">1006 · FRIENDS FIRST</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s8" class="clip scene " data-start="95.0" data-duration="10.0" data-track-index="8" style="position:absolute;inset:0;overflow:hidden;z-index:9"><div id="s8-fade" style="position:absolute;inset:0"><img id="s8-img" class="bgimg " src="assets/images/batch-01/img10_fleet.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s8-cap">1025 · RAJENDRA&#x27;S FLEET</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s9" class="clip scene " data-start="105.0" data-duration="8.0" data-track-index="9" style="position:absolute;inset:0;overflow:hidden;z-index:10"><div id="s9-fade" style="position:absolute;inset:0"><img id="s9-img" class="bgimg " src="assets/images/batch-01/img01_hook_vimana.jpg" alt="" style=""/><div class="vig"></div><div class="docpanel" id="s9-doc"><div class="dt">FROM THE RECORD</div><div class="db">THE STELE LIST</div></div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s10" class="clip scene " data-start="113.0" data-duration="6.0" data-track-index="10" style="position:absolute;inset:0;overflow:hidden;z-index:11"><div id="s10-fade" style="position:absolute;inset:0"><img id="s10-img" class="bgimg " src="assets/images/batch-04/img38_wargate.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s10-cap">KING CAPTURED</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s11" class="clip scene " data-start="119.0" data-duration="21.0" data-track-index="11" style="position:absolute;inset:0;overflow:hidden;z-index:12"><div id="s11-fade" style="position:absolute;inset:0"><img id="s11-img" class="bgimg " src="assets/images/batch-04/img40_china_embassy.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s11-cap">WHY? · 4 THEORIES · NONE PROVEN</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s12" class="clip scene " data-start="140.0" data-duration="13.0" data-track-index="12" style="position:absolute;inset:0;overflow:hidden;z-index:13"><div id="s12-fade" style="position:absolute;inset:0"><img id="s12-img" class="bgimg " src="assets/images/batch-01/img10_fleet.jpg" alt="" style=""/><div class="vig"></div><div style="position:absolute;inset:0;background:rgba(3,5,9,.38);z-index:4"></div><svg style="position:absolute;inset:0;z-index:5" viewBox="0 0 1920 1080"><path d="M500,1080 L860,420 L980,420 L780,1080 Z" fill="#C4A574" opacity=".35"/><path d="M1420,1080 L1060,420 L1180,420 L1640,1080 Z" fill="#C4A574" opacity=".35"/></svg><div class="cap" id="s12-cap"><b>RAID, NOT EMPIRE · 1015 / 1033 / 1077</b></div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s13" class="clip scene " data-start="153.0" data-duration="6.0" data-track-index="13" style="position:absolute;inset:0;overflow:hidden;z-index:14"><div id="s13-fade" style="position:absolute;inset:0"><img id="s13-img" class="bgimg " src="assets/images/batch-01/img01_hook_vimana.jpg" alt="" style=""/><div class="vig"></div><div style="position:absolute;inset:0;background:rgba(3,5,9,.45);z-index:4"></div><div class="numgiant" id="s13-n" style="font-size:140px">4 PARTS OF ONE MACHINE</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div><div id="s14" class="clip scene " data-start="159.0" data-duration="13.0" data-track-index="14" style="position:absolute;inset:0;overflow:hidden;z-index:15"><div id="s14-fade" style="position:absolute;inset:0"><img id="s14-img" class="bgimg " src="assets/images/batch-02/img11_ramp_legend.jpg" alt="" style=""/><div class="vig"></div><div class="grad"></div><div class="cap" id="s14-cap">→ CH.4 · THE RAMP ON TRIAL</div><div class="aitag">AI-ILLUSTRATIVE</div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.fromTo("#s0-img",{"scale": 1.07, "xPercent": 0, "yPercent": 0},{"scale": 1.2, "xPercent": 0, "yPercent": 0, "duration": 11.95, "ease": "none"},0.0);
+tl.set("#s0-fade",{"opacity": 1},0.0);
+tl.fromTo("#s0-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},0.0);
+tl.fromTo("#s0-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},11.7);
+tl.fromTo("#s0-t",{"opacity": 0, "y": 46, "scale": 0.96},{"opacity": 1, "y": 0, "scale": 1, "duration": 0.7, "ease": "power3.out"},0.15);
+tl.fromTo("#s0-stamp",{"opacity": 0, "scale": 1.25},{"opacity": 1, "scale": 1, "duration": 0.45, "ease": "power4.out"},0.05);
+tl.fromTo("#s1-img",{"scale": 1.24, "xPercent": 0, "yPercent": 0},{"scale": 1.08, "xPercent": 0, "yPercent": 0, "duration": 13.95, "ease": "none"},12.0);
+tl.set("#s1-fade",{"opacity": 1},12.0);
+tl.fromTo("#s1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},12.0);
+tl.fromTo("#s1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},25.7);
+tl.fromTo("#s1-t",{"opacity": 0, "scale": 1.18},{"opacity": 1, "scale": 1, "duration": 0.5, "ease": "power4.out"},12.1);
+tl.fromTo("#s2-img",{"scale": 1.18, "xPercent": 1.5, "yPercent": 0},{"scale": 1.26, "xPercent": -1.5, "yPercent": 0, "duration": 7.95, "ease": "none"},26.0);
+tl.set("#s2-fade",{"opacity": 1},26.0);
+tl.fromTo("#s2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},26.0);
+tl.fromTo("#s2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},33.7);
+tl.fromTo("#s2-t",{"opacity": 0, "scale": 1.18},{"opacity": 1, "scale": 1, "duration": 0.5, "ease": "power4.out"},26.1);
+tl.fromTo("#s3-img",{"scale": 1.16, "xPercent": -2, "yPercent": 1},{"scale": 1.16, "xPercent": 2, "yPercent": -1, "duration": 11.95, "ease": "none"},34.0);
+tl.set("#s3-fade",{"opacity": 1},34.0);
+tl.fromTo("#s3-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},34.0);
+tl.fromTo("#s3-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},45.65);
+tl.fromTo("#s3-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},34.25);
+tl.fromTo("#s4-img",{"scale": 1.02, "xPercent": 0, "yPercent": 0},{"scale": 1.16, "xPercent": 0, "yPercent": 0, "duration": 12.95, "ease": "none"},46.0);
+tl.set("#s4-fade",{"opacity": 1},46.0);
+tl.fromTo("#s4-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},46.0);
+tl.fromTo("#s4-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},58.65);
+tl.fromTo("#s4-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},46.25);
+tl.fromTo("#s5-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 9.95, "ease": "none"},59.0);
+tl.set("#s5-fade",{"opacity": 1},59.0);
+tl.fromTo("#s5-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},59.0);
+tl.fromTo("#s5-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},68.65);
+tl.fromTo("#s6-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 10.95, "ease": "none"},69.0);
+tl.set("#s6-fade",{"opacity": 1},69.0);
+tl.fromTo("#s6-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},69.0);
+tl.fromTo("#s6-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},79.7);
+tl.fromTo("#s6-n",{"opacity": 0, "scale": 1.3},{"opacity": 1, "scale": 1, "duration": 0.55, "ease": "power3.out"},69.12);
+tl.fromTo("#s7-img",{"scale": 1.07, "xPercent": 0, "yPercent": 0},{"scale": 1.2, "xPercent": 0, "yPercent": 0, "duration": 14.95, "ease": "none"},80.0);
+tl.set("#s7-fade",{"opacity": 1},80.0);
+tl.fromTo("#s7-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},80.0);
+tl.fromTo("#s7-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},94.65);
+tl.fromTo("#s7-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},80.25);
+tl.fromTo("#s8-img",{"scale": 1.24, "xPercent": 0, "yPercent": 0},{"scale": 1.08, "xPercent": 0, "yPercent": 0, "duration": 9.95, "ease": "none"},95.0);
+tl.set("#s8-fade",{"opacity": 1},95.0);
+tl.fromTo("#s8-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},95.0);
+tl.fromTo("#s8-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},104.65);
+tl.fromTo("#s8-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},95.25);
+tl.fromTo("#s9-img",{"scale": 1.18, "xPercent": 1.5, "yPercent": 0},{"scale": 1.26, "xPercent": -1.5, "yPercent": 0, "duration": 7.95, "ease": "none"},105.0);
+tl.set("#s9-fade",{"opacity": 1},105.0);
+tl.fromTo("#s9-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},105.0);
+tl.fromTo("#s9-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},112.7);
+tl.fromTo("#s9-doc",{"opacity": 0, "x": 60, "rotate": 1.5},{"opacity": 1, "x": 0, "rotate": 0, "duration": 0.6, "ease": "power3.out"},105.2);
+tl.fromTo("#s10-img",{"scale": 1.16, "xPercent": -2, "yPercent": 1},{"scale": 1.16, "xPercent": 2, "yPercent": -1, "duration": 5.95, "ease": "none"},113.0);
+tl.set("#s10-fade",{"opacity": 1},113.0);
+tl.fromTo("#s10-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},113.0);
+tl.fromTo("#s10-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},118.65);
+tl.fromTo("#s10-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},113.25);
+tl.fromTo("#s11-img",{"scale": 1.02, "xPercent": 0, "yPercent": 0},{"scale": 1.16, "xPercent": 0, "yPercent": 0, "duration": 20.95, "ease": "none"},119.0);
+tl.set("#s11-fade",{"opacity": 1},119.0);
+tl.fromTo("#s11-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},119.0);
+tl.fromTo("#s11-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},139.65);
+tl.fromTo("#s11-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},119.25);
+tl.fromTo("#s12-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 12.95, "ease": "none"},140.0);
+tl.set("#s12-fade",{"opacity": 1},140.0);
+tl.fromTo("#s12-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},140.0);
+tl.fromTo("#s12-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},152.65);
+tl.fromTo("#s13-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 5.95, "ease": "none"},153.0);
+tl.set("#s13-fade",{"opacity": 1},153.0);
+tl.fromTo("#s13-fade",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power1.out"},153.0);
+tl.fromTo("#s13-fade",{"opacity": 1},{"opacity": 0, "duration": 0.3, "ease": "power1.in"},158.7);
+tl.fromTo("#s13-n",{"opacity": 0, "scale": 1.3},{"opacity": 1, "scale": 1, "duration": 0.55, "ease": "power3.out"},153.12);
+tl.fromTo("#s14-img",{"scale": 1.07, "xPercent": 0, "yPercent": 0},{"scale": 1.2, "xPercent": 0, "yPercent": 0, "duration": 12.95, "ease": "none"},159.0);
+tl.set("#s14-fade",{"opacity": 1},159.0);
+tl.fromTo("#s14-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},159.0);
+tl.fromTo("#s14-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},171.65);
+tl.fromTo("#s14-cap",{"opacity": 0, "y": 24},{"opacity": 1, "y": 0, "duration": 0.55, "ease": "power2.out"},159.25);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
