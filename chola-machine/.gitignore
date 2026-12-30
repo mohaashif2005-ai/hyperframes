@@ -4,3 +4,5 @@ renders/
 build/assets/
 build/renders/
 sample_slang.mp3
+build/audio/seg*_vo.mp3
+build/render_all.sh.log
