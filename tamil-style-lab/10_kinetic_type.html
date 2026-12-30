@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1080, height=1350"/>
+<title>10 · Kinetic Type — நாலு தடயம்</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#1a1512;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .k10-ghost{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;white-space:nowrap;z-index:1}
+    .k10-word{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;z-index:6;line-height:1.1}
+    .k10-img{position:absolute;left:140px;width:800px;height:560px;overflow:hidden;z-index:5;
+      box-shadow:0 30px 70px rgba(0,0,0,.45)}
+    .k10-img img{width:100%;height:100%;object-fit:cover;display:block}
+    .k10-num{position:absolute;left:44px;bottom:36px;font-size:34px;font-weight:700;z-index:7}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1350">
+<audio id="music" class="clip" src="assets/audio/pulse.wav" data-start="0" data-duration="10" data-track-index="20" data-volume="0.8"></audio>
+<div id="k1" class="clip scene " data-start="0.0" data-duration="1.7" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;background:#d93a2b;z-index:1"><div id="k1-fade" style="position:absolute;inset:0"><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:-100px;font-size:190px;color:#fdfaf2;opacity:.13">யானை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:165px;font-size:190px;color:#fdfaf2;opacity:.13">யானை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:355px;font-size:190px;color:#fdfaf2;opacity:.13">யானை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:1180px;font-size:190px;color:#fdfaf2;opacity:.13">யானை</div><div id="k1-w" class="k10-word ta" style="top:170px;font-size:190px;color:#fdfaf2">யானை</div><div id="k1-im" class="k10-img" data-layout-allow-overlap style="top:560px"><img id="k1-img2" src="assets/images/04_elephant_hall.jpg"/></div><div id="k1-n" class="k10-num ta" style="color:#2b0d08">ஒன்று</div></div></div><div id="k2" class="clip scene " data-start="1.7" data-duration="1.7" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;background:#f2b705;z-index:2"><div id="k2-fade" style="position:absolute;inset:0"><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:-100px;font-size:190px;color:#16130e;opacity:.13">முரசு</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:165px;font-size:190px;color:#16130e;opacity:.13">முரசு</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:355px;font-size:190px;color:#16130e;opacity:.13">முரசு</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:1180px;font-size:190px;color:#16130e;opacity:.13">முரசு</div><div id="k2-w" class="k10-word ta" style="top:170px;font-size:190px;color:#16130e">முரசு</div><div id="k2-im" class="k10-img" data-layout-allow-overlap style="top:560px"><img id="k2-img2" src="assets/images/08_broken_drum.jpg"/></div><div id="k2-n" class="k10-num ta" style="color:#3a2a02">இரண்டு</div></div></div><div id="k3" class="clip scene " data-start="3.4" data-duration="1.7" data-track-index="2" style="position:absolute;inset:0;overflow:hidden;background:#14665a;z-index:3"><div id="k3-fade" style="position:absolute;inset:0"><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:-100px;font-size:190px;color:#fdfaf2;opacity:.13">குடை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:165px;font-size:190px;color:#fdfaf2;opacity:.13">குடை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:355px;font-size:190px;color:#fdfaf2;opacity:.13">குடை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:1180px;font-size:190px;color:#fdfaf2;opacity:.13">குடை</div><div id="k3-w" class="k10-word ta" style="top:170px;font-size:190px;color:#fdfaf2">குடை</div><div id="k3-im" class="k10-img" data-layout-allow-overlap style="top:560px"><img id="k3-img2" src="assets/images/09_slain_warrior.jpg"/></div><div id="k3-n" class="k10-num ta" style="color:#0b2f2a">மூன்று</div></div></div><div id="k4" class="clip scene " data-start="5.1" data-duration="1.7" data-track-index="3" style="position:absolute;inset:0;overflow:hidden;background:#f3ead8;z-index:4"><div id="k4-fade" style="position:absolute;inset:0"><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:-100px;font-size:190px;color:#c01616;opacity:.13">குதிரை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:165px;font-size:190px;color:#c01616;opacity:.13">குதிரை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:355px;font-size:190px;color:#c01616;opacity:.13">குதிரை</div><div class="k10-ghost" data-layout-allow-overflow data-layout-allow-overlap style="top:1180px;font-size:190px;color:#c01616;opacity:.13">குதிரை</div><div id="k4-w" class="k10-word ta" style="top:170px;font-size:190px;color:#c01616">குதிரை</div><div id="k4-im" class="k10-img" data-layout-allow-overlap style="top:560px"><img id="k4-img2" src="assets/images/05_horse_street.jpg"/></div><div id="k4-n" class="k10-num ta" style="color:#c01616">நான்கு</div></div></div><div id="k5" class="clip scene " data-start="6.8" data-duration="3.2" data-track-index="4" style="position:absolute;inset:0;overflow:hidden;background:#141110;z-index:5"><div id="k5-fade" style="position:absolute;inset:0"><div id="k5-w0" class="ta" style="position:absolute;left:0;width:1080px;top:180px;text-align:center;font-size:150px;font-weight:900;color:#fdfaf2;z-index:6">யானை</div><div id="k5-w1" class="ta" style="position:absolute;left:0;width:1080px;top:365px;text-align:center;font-size:150px;font-weight:900;color:#f2b705;z-index:6">முரசு</div><div id="k5-w2" class="ta" style="position:absolute;left:0;width:1080px;top:550px;text-align:center;font-size:150px;font-weight:900;color:#d93a2b;z-index:6">குடை</div><div id="k5-w3" class="ta" style="position:absolute;left:0;width:1080px;top:735px;text-align:center;font-size:150px;font-weight:900;color:#2fae9c;z-index:6">குதிரை</div><div id="k5-sub" class="ta" style="position:absolute;left:0;width:1080px;top:960px;text-align:center;font-size:44px;font-weight:700;color:#f3ead8;z-index:6">நாலும் ஒரே ராஜாவோடது</div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.fromTo("#k1-w",{"opacity": 0, "scale": 3.2},{"opacity": 1, "scale": 1, "duration": 0.38, "ease": "power4.out"},0.08);
+tl.fromTo("#k1-im",{"opacity": 0, "y": 140},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "power3.out"},0.3);
+tl.fromTo("#k1-img2",{"scale": 1.14},{"scale": 1.04, "duration": 1.3, "ease": "none"},0.3);
+tl.fromTo("#k1-n",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power2.out"},0.55);
+tl.fromTo("#k2-w",{"opacity": 0, "scale": 3.2},{"opacity": 1, "scale": 1, "duration": 0.38, "ease": "power4.out"},1.78);
+tl.fromTo("#k2-im",{"opacity": 0, "y": 140},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "power3.out"},2.0);
+tl.fromTo("#k2-img2",{"scale": 1.14},{"scale": 1.04, "duration": 1.3, "ease": "none"},2.0);
+tl.fromTo("#k2-n",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power2.out"},2.25);
+tl.fromTo("#k3-w",{"opacity": 0, "scale": 3.2},{"opacity": 1, "scale": 1, "duration": 0.38, "ease": "power4.out"},3.48);
+tl.fromTo("#k3-im",{"opacity": 0, "y": 140},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "power3.out"},3.6999999999999997);
+tl.fromTo("#k3-img2",{"scale": 1.14},{"scale": 1.04, "duration": 1.3, "ease": "none"},3.6999999999999997);
+tl.fromTo("#k3-n",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power2.out"},3.95);
+tl.fromTo("#k4-w",{"opacity": 0, "scale": 3.2},{"opacity": 1, "scale": 1, "duration": 0.38, "ease": "power4.out"},5.18);
+tl.fromTo("#k4-im",{"opacity": 0, "y": 140},{"opacity": 1, "y": 0, "duration": 0.45, "ease": "power3.out"},5.3999999999999995);
+tl.fromTo("#k4-img2",{"scale": 1.14},{"scale": 1.04, "duration": 1.3, "ease": "none"},5.3999999999999995);
+tl.fromTo("#k4-n",{"opacity": 0},{"opacity": 1, "duration": 0.3, "ease": "power2.out"},5.6499999999999995);
+tl.set("#k5-fade",{"opacity": 1},6.8);
+tl.fromTo("#k5-fade",{"opacity": 0},{"opacity": 1, "duration": 0.25, "ease": "power1.out"},6.8);
+tl.fromTo("#k5-fade",{"opacity": 1},{"opacity": 0, "duration": 0.25, "ease": "power1.in"},9.75);
+tl.fromTo("#k5-w0",{"opacity": 0, "x": -260},{"opacity": 1, "x": 0, "duration": 0.4, "ease": "power4.out"},6.95);
+tl.fromTo("#k5-w1",{"opacity": 0, "x": -260},{"opacity": 1, "x": 0, "duration": 0.4, "ease": "power4.out"},7.23);
+tl.fromTo("#k5-w2",{"opacity": 0, "x": -260},{"opacity": 1, "x": 0, "duration": 0.4, "ease": "power4.out"},7.51);
+tl.fromTo("#k5-w3",{"opacity": 0, "x": -260},{"opacity": 1, "x": 0, "duration": 0.4, "ease": "power4.out"},7.79);
+tl.fromTo("#k5-sub",{"opacity": 0, "y": 34},{"opacity": 1, "y": 0, "duration": 0.5, "ease": "power3.out"},8.25);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

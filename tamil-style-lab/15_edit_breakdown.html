@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=1920, height=1080"/>
+<title>15 · Edit Breakdown — மூல படம் → பிரித்த பகுதிகள்</title>
+<script src="assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-500.woff2') format('woff2');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'Noto Sans Tamil';src:url('assets/fonts/NotoSansTamil-900.woff2') format('woff2');font-weight:900;font-style:normal;font-display:block}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#0c0a08;font-family:'Noto Sans Tamil',Inter,sans-serif}
+#root{position:absolute;inset:0;overflow:hidden}
+.scene{background:#000}
+.bgimg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;object-fit:cover}
+.ta{font-family:'Noto Sans Tamil',Inter,sans-serif}
+.serifta{font-family:'EB Garamond','Noto Sans Tamil',serif}
+.mono{font-family:'JetBrains Mono',monospace}
+
+    .e-chip{position:absolute;background:#14100b;border:2px solid #c9a35f;color:#f3e3bc;font-weight:700;
+      padding:14px 26px;font-size:34px;z-index:10;box-shadow:0 14px 34px rgba(0,0,0,.6)}
+    .e-chip small{display:block;font-size:24px;color:#b9a67e;font-family:'JetBrains Mono',monospace;margin-top:4px}
+    .checker{background:repeating-conic-gradient(#8a8a8a 0% 25%,#c8c8c8 0% 50%) 0 0/36px 36px}
+    .e-line{position:absolute;background:#c9a35f;z-index:9}
+    </style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="16" data-width="1920" data-height="1080">
+<audio id="music" class="clip" src="assets/audio/news.wav" data-start="0" data-duration="16" data-track-index="20" data-volume="0.7"></audio>
+<div id="e1" class="clip scene " data-start="0" data-duration="12.2" data-track-index="0" style="position:absolute;inset:0;overflow:hidden;z-index:1"><div id="e1-fade" style="position:absolute;inset:0"><img id="e1-img" class="bgimg " src="assets/images/10_old_sage.jpg" alt="" style=""/><div id="e-alpha" class="checker" style="position:absolute;right:90px;top:120px;width:560px;height:560px;border:3px solid #c9a35f;z-index:4;overflow:hidden"><img id="e-alpha-img" src="assets/images/10_old_sage.jpg" style="position:absolute;left:-30%;top:-10%;width:190%;height:120%;object-fit:cover"/></div><div id="e-chip1" class="e-chip ta" style="left:90px;top:110px">மூல படம்<small>SOURCE_FRAME_001</small></div><div id="e-chip2" class="e-chip ta" style="right:90px;top:720px;width:560px;text-align:center">இந்த தனியா பிரித்தாங்க<small>SUBJECT · ALPHA</small></div><div id="e-line2" class="e-line" style="right:370px;top:680px;width:3px;height:44px"></div><div id="e-chip3" class="e-chip ta" style="left:90px;top:640px">எரி நட்சத்திரம் தேர்ந்தாங்க<small>COMET · SELECTED</small></div><div id="e-comet" style="position:absolute;left:430px;top:520px;width:300px;height:170px;border:3px solid #c9a35f;overflow:hidden;z-index:5;box-shadow:0 18px 44px rgba(0,0,0,.6)"><img src="assets/images/02_comet_sea.jpg" style="width:100%;height:100%;object-fit:cover"/></div><div id="e-chip4" class="e-chip ta" style="left:90px;top:880px">வெளிச்சம், பணி, திரை<small>GRADE · GRAIN · VIGNETTE</small></div></div></div><div id="e2" class="clip scene " data-start="12.2" data-duration="3.8" data-track-index="1" style="position:absolute;inset:0;overflow:hidden;background:#0c0a08;z-index:2"><div id="e2-fade" style="position:absolute;inset:0"><img id="e-before" src="assets/images/10_old_sage.jpg" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover"/><img id="e-after" src="assets/images/10_old_sage.jpg" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;clip-path:inset(0px 0px 0px 960px)"/><div id="e-divider" style="position:absolute;left:957px;top:0;width:6px;height:1080px;background:#c9a35f;z-index:8;box-shadow:0 0 24px rgba(0,0,0,.7)"></div><div id="e-lbl1" class="e-chip ta" style="left:90px;top:90px">முன்பு<small>BEFORE</small></div><div id="e-lbl2" class="e-chip ta" style="right:90px;top:90px">பின்பு<small>AFTER</small></div></div></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({paused: true});
+tl.fromTo("#e1-img",{"scale": 1.06, "xPercent": 0, "yPercent": 0},{"scale": 1.09, "xPercent": 0, "yPercent": 0, "duration": 12.149999999999999, "ease": "none"},0);
+tl.set("#e1-fade",{"opacity": 1},0);
+tl.fromTo("#e1-fade",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power1.out"},0);
+tl.fromTo("#e1-fade",{"opacity": 1},{"opacity": 0, "duration": 0.4, "ease": "power1.in"},11.8);
+tl.fromTo("#e-chip1",{"opacity": 0, "x": -60},{"opacity": 1, "x": 0, "duration": 0.5, "ease": "power3.out"},0.8);
+tl.fromTo("#e-alpha",{"opacity": 0, "scale": 0.9},{"opacity": 1, "scale": 1, "duration": 0.6, "ease": "power3.out"},2.6);
+tl.fromTo("#e-alpha-img",{"x": 40},{"x": -30, "duration": 9.0, "ease": "none"},2.6);
+tl.fromTo("#e-chip2",{"opacity": 0, "y": 40},{"opacity": 1, "y": 0, "duration": 0.5, "ease": "power3.out"},3.4);
+tl.fromTo("#e-line2",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power2.out"},3.4);
+tl.fromTo("#e-chip3",{"opacity": 0, "x": -60},{"opacity": 1, "x": 0, "duration": 0.5, "ease": "power3.out"},5.6);
+tl.fromTo("#e-comet",{"opacity": 0, "scale": 0.85},{"opacity": 1, "scale": 1, "duration": 0.55, "ease": "power3.out"},6.4);
+tl.fromTo("#e-chip4",{"opacity": 0, "y": 40},{"opacity": 1, "y": 0, "duration": 0.5, "ease": "power3.out"},8.2);
+tl.set("#e2-fade",{"opacity": 1},12.2);
+tl.fromTo("#e2-fade",{"opacity": 0},{"opacity": 1, "duration": 0.35, "ease": "power1.out"},12.2);
+tl.fromTo("#e2-fade",{"opacity": 1},{"opacity": 0, "duration": 0.35, "ease": "power1.in"},15.65);
+tl.fromTo("#e-after",{"clipPath": "inset(0px 0px 0px 960px)"},{"clipPath": "inset(0px 0px 0px 400px)", "duration": 2.2, "ease": "power2.inOut"},12.8);
+tl.fromTo("#e-divider",{"x": 0},{"x": -560, "duration": 2.2, "ease": "power2.inOut"},12.8);
+tl.fromTo("#e-lbl1",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power2.out"},12.7);
+tl.fromTo("#e-lbl2",{"opacity": 0},{"opacity": 1, "duration": 0.4, "ease": "power2.out"},13.6);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
